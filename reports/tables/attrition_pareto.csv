@@ -1,0 +1,10 @@
+rank_no,JobRole,attrition_count,cumulative_share_pct
+1,Laboratory Technician,60,26.2
+2,Sales Executive,55,50.2
+3,Research Scientist,44,69.4
+4,Sales Representative,33,83.8
+5,Human Resources,12,89.1
+6,Healthcare Representative,9,96.9
+6,Manufacturing Director,9,96.9
+8,Manager,5,99.1
+9,Research Director,2,100.0

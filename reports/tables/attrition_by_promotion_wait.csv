@@ -1,0 +1,4 @@
+Promotion_Wait_Band,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+0-1 yrs,898,153,17.0,66.8,5706.0
+2-4 yrs,260,41,15.8,17.9,6816.0
+5+ yrs,255,35,13.7,15.3,9081.0

@@ -1,0 +1,6 @@
+step,rows
+Raw rows,1480
+Removed exact duplicate rows,7
+Removed rows missing YearsWithCurrManager,57
+Removed conflicting duplicate EmpID rows (kept first),3
+Clean rows,1413

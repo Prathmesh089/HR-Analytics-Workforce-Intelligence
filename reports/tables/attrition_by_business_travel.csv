@@ -1,0 +1,4 @@
+BusinessTravel,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+Travel_Frequently,268,67,25.0,29.3,6167.0
+Travel_Rarely,998,150,15.0,65.5,6647.0
+Non-Travel,147,12,8.2,5.2,6294.0

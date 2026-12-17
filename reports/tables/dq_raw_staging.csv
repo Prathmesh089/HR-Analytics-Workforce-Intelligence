@@ -1,0 +1,7 @@
+check_name,issue_count,note
+Total raw rows,1480,Rows in the raw CSV
+Duplicate EmpID values,10,Same employee ID appears more than once
+Exact duplicate rows,7,Identical rows repeated
+Missing YearsWithCurrManager,57,Blank values
+Inconsistent BusinessTravel label,8,TravelRarely should be Travel_Rarely
+"Constant columns (EmployeeCount, StandardHours, Over18)",3,Single-value columns carry no information

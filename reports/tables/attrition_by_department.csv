@@ -1,0 +1,4 @@
+Department,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+Sales,433,90,20.8,39.3,6934.0
+Human Resources,62,12,19.4,5.2,6659.0
+Research & Development,918,127,13.8,55.5,6314.0

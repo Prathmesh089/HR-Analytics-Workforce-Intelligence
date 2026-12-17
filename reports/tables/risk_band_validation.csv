@@ -1,0 +1,4 @@
+risk_band,employees,leavers,actual_attrition_rate_pct
+Low,1010,66,6.5
+Medium,335,112,33.4
+High,68,51,75.0

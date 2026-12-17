@@ -1,0 +1,5 @@
+Job_Satisfaction_Level,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+Low,274,62,22.6,27.1,6582.0
+Medium,274,46,16.8,20.1,6551.0
+High,426,71,16.7,31.0,6432.0
+Very High,439,50,11.4,21.8,6546.0

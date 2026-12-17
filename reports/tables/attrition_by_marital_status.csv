@@ -1,0 +1,4 @@
+MaritalStatus,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+Single,448,117,26.1,51.1,5919.0
+Married,649,80,12.3,34.9,6820.0
+Divorced,316,32,10.1,14.0,6754.0

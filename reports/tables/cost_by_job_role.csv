@@ -1,0 +1,10 @@
+job_role,headcount,leavers,attrition_rate_pct,replacement_cost,share_of_cost_pct
+Sales Executive,315,55,17.5,2453004.0,37.6
+Laboratory Technician,248,60,24.2,1036578.0,15.9
+Research Scientist,275,44,16.0,722490.0,11.1
+Manager,100,5,5.0,503922.0,7.7
+Sales Representative,82,33,40.2,468216.0,7.2
+Healthcare Representative,126,9,7.1,461604.0,7.1
+Manufacturing Director,139,9,6.5,381642.0,5.8
+Human Resources,51,12,23.5,267534.0,4.1
+Research Director,77,2,2.6,232746.0,3.6

@@ -1,0 +1,1414 @@
+EmpID,Department,JobRole,MonthlyIncome,Attrition,risk_score,risk_band
+RM297,Research & Development,Laboratory Technician,1420,Yes,0.718,High
+RM302,Sales,Sales Representative,1200,No,0.789,High
+RM458,Sales,Sales Representative,1878,Yes,0.917,High
+RM728,Research & Development,Research Scientist,1051,No,0.774,High
+RM829,Research & Development,Laboratory Technician,1904,Yes,0.697,High
+RM973,Research & Development,Laboratory Technician,1611,No,0.721,High
+RM1154,Sales,Sales Representative,1569,Yes,0.877,High
+RM1312,Research & Development,Research Scientist,1514,No,0.684,High
+RM128,Sales,Sales Representative,1675,Yes,0.887,High
+RM150,Research & Development,Laboratory Technician,1483,No,0.696,High
+RM172,Sales,Sales Representative,2325,Yes,0.786,High
+RM178,Research & Development,Laboratory Technician,1102,Yes,0.807,High
+RM423,Human Resources,Human Resources,2564,Yes,0.71,High
+RM689,Sales,Sales Representative,2121,Yes,0.892,High
+RM854,Research & Development,Research Scientist,2552,No,0.774,High
+RM893,Research & Development,Research Scientist,1859,Yes,0.844,High
+RM910,Research & Development,Research Scientist,2994,No,0.681,High
+RM103,Research & Development,Laboratory Technician,2926,Yes,0.786,High
+RM488,Research & Development,Research Scientist,2836,No,0.629,Medium
+RM514,Research & Development,Research Scientist,1009,Yes,0.689,High
+RM663,Sales,Sales Representative,2044,Yes,0.453,Medium
+RM690,Research & Development,Laboratory Technician,2973,Yes,0.675,High
+RM732,Research & Development,Research Scientist,2600,Yes,0.784,High
+RM777,Sales,Sales Representative,2323,Yes,0.708,High
+RM857,Research & Development,Laboratory Technician,3033,No,0.553,Medium
+RM877,Sales,Sales Representative,2678,No,0.441,Medium
+RM1179,Sales,Sales Representative,2783,No,0.634,Medium
+RM1198,Sales,Sales Representative,2728,No,0.492,Medium
+RM275,Research & Development,Research Scientist,3230,No,0.485,Medium
+RM358,Sales,Sales Representative,2174,Yes,0.757,High
+RM371,Sales,Sales Representative,2716,Yes,0.73,High
+RM497,Sales,Sales Representative,3447,No,0.483,Medium
+RM664,Research & Development,Research Scientist,2693,Yes,0.593,Medium
+RM778,Research & Development,Laboratory Technician,1416,Yes,0.76,High
+RM816,Research & Development,Research Scientist,2070,No,0.705,High
+RM916,Research & Development,Laboratory Technician,2625,Yes,0.554,Medium
+RM1153,Research & Development,Research Scientist,3117,No,0.366,Medium
+RM1272,Sales,Sales Representative,2679,Yes,0.732,High
+RM1437,Sales,Sales Representative,2380,No,0.764,High
+RM018,Research & Development,Laboratory Technician,2935,No,0.597,Medium
+RM110,Research & Development,Laboratory Technician,2871,No,0.647,Medium
+RM129,Research & Development,Laboratory Technician,2523,No,0.304,Low
+RM161,Research & Development,Research Scientist,2323,No,0.279,Low
+RM384,Research & Development,Research Scientist,2244,No,0.332,Low
+RM444,Research & Development,Laboratory Technician,3894,Yes,0.551,Medium
+RM499,Research & Development,Research Scientist,2773,No,0.3,Low
+RM631,Research & Development,Manufacturing Director,4775,No,0.244,Low
+RM667,Research & Development,Manufacturing Director,4171,Yes,0.235,Low
+RM735,Research & Development,Laboratory Technician,2451,No,0.361,Medium
+RM861,Research & Development,Research Scientist,2853,Yes,0.489,Medium
+RM1138,Research & Development,Research Scientist,2814,No,0.64,Medium
+RM1274,Research & Development,Laboratory Technician,2398,Yes,0.743,High
+RM1340,Research & Development,Research Scientist,2472,Yes,0.833,High
+RM1424,Research & Development,Research Scientist,3375,No,0.347,Low
+RM087,Sales,Sales Representative,2322,No,0.607,Medium
+RM346,Research & Development,Research Scientist,2904,No,0.228,Low
+RM517,Research & Development,Research Scientist,2819,No,0.29,Low
+RM551,Research & Development,Laboratory Technician,2500,No,0.201,Low
+RM566,Research & Development,Research Scientist,3505,No,0.354,Medium
+RM586,Research & Development,Laboratory Technician,1601,Yes,0.662,High
+RM911,Research & Development,Research Scientist,1223,No,0.385,Medium
+RM1083,Research & Development,Laboratory Technician,2272,No,0.424,Medium
+RM1128,Research & Development,Research Scientist,2073,No,0.253,Low
+RM1202,Research & Development,Laboratory Technician,3989,Yes,0.511,Medium
+RM1214,Sales,Sales Representative,2275,Yes,0.543,Medium
+RM1239,Research & Development,Laboratory Technician,3295,No,0.422,Medium
+RM1409,Research & Development,Laboratory Technician,2647,No,0.337,Low
+RM1439,Sales,Sales Representative,1790,Yes,0.662,High
+RM021,Research & Development,Manufacturing Director,4011,No,0.193,Low
+RM035,Research & Development,Research Scientist,2293,Yes,0.539,Medium
+RM097,Sales,Sales Executive,4999,No,0.177,Low
+RM114,Research & Development,Laboratory Technician,2774,No,0.219,Low
+RM381,Sales,Sales Executive,4260,No,0.338,Low
+RM415,Sales,Sales Representative,3202,Yes,0.636,Medium
+RM471,Sales,Sales Representative,2400,No,0.383,Medium
+RM475,Research & Development,Research Scientist,2725,No,0.428,Medium
+RM477,Research & Development,Laboratory Technician,2127,No,0.69,High
+RM480,Research & Development,Laboratory Technician,2886,Yes,0.428,Medium
+RM526,Sales,Sales Executive,4577,Yes,0.474,Medium
+RM587,Research & Development,Laboratory Technician,2694,No,0.6,Medium
+RM641,Research & Development,Laboratory Technician,3162,No,0.265,Low
+RM725,Research & Development,Manufacturing Director,4377,No,0.235,Low
+RM842,Research & Development,Laboratory Technician,3597,No,0.403,Medium
+RM872,Research & Development,Laboratory Technician,2210,Yes,0.507,Medium
+RM1026,Sales,Sales Executive,4162,No,0.244,Low
+RM1061,Research & Development,Laboratory Technician,3172,Yes,0.813,High
+RM1062,Sales,Sales Representative,2033,No,0.572,Medium
+RM1098,Research & Development,Laboratory Technician,2296,No,0.605,Medium
+RM1169,Research & Development,Research Scientist,3760,No,0.563,Medium
+RM1218,Research & Development,Research Scientist,4401,No,0.124,Low
+RM1223,Human Resources,Human Resources,1555,Yes,0.493,Medium
+RM1231,Research & Development,Laboratory Technician,3907,No,0.294,Low
+RM1246,Human Resources,Human Resources,2145,No,0.473,Medium
+RM1408,Research & Development,Healthcare Representative,4617,No,0.325,Low
+RM108,Sales,Sales Executive,5744,Yes,0.453,Medium
+RM109,Research & Development,Research Scientist,2889,No,0.294,Low
+RM268,Research & Development,Healthcare Representative,4000,No,0.177,Low
+RM398,Sales,Sales Executive,4487,No,0.502,Medium
+RM479,Sales,Sales Representative,2096,No,0.383,Medium
+RM518,Sales,Sales Executive,4851,No,0.165,Low
+RM564,Sales,Sales Executive,6180,No,0.308,Low
+RM619,Research & Development,Research Scientist,3424,No,0.416,Medium
+RM635,Sales,Sales Executive,4194,No,0.375,Medium
+RM639,Sales,Sales Executive,4256,No,0.352,Medium
+RM684,Sales,Sales Representative,2413,Yes,0.748,High
+RM797,Research & Development,Laboratory Technician,3691,Yes,0.315,Low
+RM886,Sales,Sales Executive,4950,No,0.31,Low
+RM912,Sales,Sales Representative,1118,Yes,0.879,High
+RM935,Research & Development,Research Scientist,2096,No,0.474,Medium
+RM966,Research & Development,Laboratory Technician,3669,No,0.218,Low
+RM994,Sales,Sales Executive,6232,No,0.33,Low
+RM1004,Research & Development,Laboratory Technician,3229,No,0.349,Low
+RM1022,Sales,Sales Representative,4400,Yes,0.446,Medium
+RM1175,Research & Development,Manufacturing Director,5206,No,0.113,Low
+RM1412,Human Resources,Human Resources,2187,No,0.374,Medium
+RM1414,Research & Development,Laboratory Technician,3977,No,0.433,Medium
+RM1434,Sales,Sales Executive,4907,No,0.274,Low
+RM043,Research & Development,Laboratory Technician,2293,Yes,0.76,High
+RM055,Sales,Sales Executive,4157,No,0.498,Medium
+RM126,Research & Development,Research Scientist,2368,No,0.363,Medium
+RM135,Human Resources,Human Resources,2942,No,0.201,Low
+RM279,Research & Development,Manufacturing Director,6397,No,0.218,Low
+RM285,Research & Development,Healthcare Representative,4741,No,0.372,Medium
+RM289,Research & Development,Laboratory Technician,2373,Yes,0.617,Medium
+RM294,Sales,Sales Executive,5828,Yes,0.544,Medium
+RM356,Sales,Sales Executive,5296,No,0.14,Low
+RM383,Research & Development,Research Scientist,3102,Yes,0.376,Medium
+RM419,Research & Development,Research Scientist,2886,No,0.296,Low
+RM454,Human Resources,Human Resources,2741,Yes,0.565,Medium
+RM461,Sales,Sales Executive,4306,No,0.486,Medium
+RM464,Research & Development,Laboratory Technician,2340,Yes,0.917,High
+RM476,Sales,Sales Executive,6272,No,0.249,Low
+RM506,Research & Development,Laboratory Technician,2659,No,0.55,Medium
+RM572,Research & Development,Laboratory Technician,4364,No,0.472,Medium
+RM574,Sales,Sales Executive,5326,Yes,0.462,Medium
+RM615,Research & Development,Research Scientist,2366,Yes,0.513,Medium
+RM686,Sales,Sales Executive,4294,No,0.356,Medium
+RM734,Research & Development,Manufacturing Director,5472,No,0.157,Low
+RM749,Sales,Sales Executive,4969,Yes,0.472,Medium
+RM763,Research & Development,Research Scientist,2042,Yes,0.583,Medium
+RM770,Research & Development,Research Scientist,2007,No,0.327,Low
+RM782,Research & Development,Laboratory Technician,3955,No,0.213,Low
+RM798,Research & Development,Laboratory Technician,2377,Yes,0.535,Medium
+RM844,Research & Development,Laboratory Technician,4420,No,0.155,Low
+RM913,Research & Development,Research Scientist,2875,No,0.503,Medium
+RM999,Research & Development,Research Scientist,3904,No,0.337,Low
+RM1005,Research & Development,Laboratory Technician,3578,No,0.327,Low
+RM1119,Research & Development,Research Scientist,2061,No,0.65,Medium
+RM1207,Research & Development,Laboratory Technician,2570,No,0.263,Low
+RM1225,Research & Development,Laboratory Technician,2305,No,0.326,Low
+RM1298,Human Resources,Human Resources,2148,Yes,0.539,Medium
+RM1310,Sales,Sales Executive,4684,No,0.31,Low
+RM1350,Research & Development,Research Scientist,2933,No,0.596,Medium
+RM1362,Research & Development,Laboratory Technician,2544,No,0.297,Low
+RM1387,Research & Development,Laboratory Technician,2867,No,0.349,Low
+RM1465,Sales,Sales Representative,2966,No,0.54,Medium
+RM005,Research & Development,Laboratory Technician,3468,No,0.321,Low
+RM042,Research & Development,Laboratory Technician,2341,No,0.512,Medium
+RM044,Sales,Sales Executive,8726,No,0.273,Low
+RM162,Research & Development,Research Scientist,2024,No,0.354,Medium
+RM165,Research & Development,Research Scientist,2566,No,0.564,Medium
+RM171,Research & Development,Research Scientist,3058,No,0.471,Medium
+RM192,Research & Development,Research Scientist,2279,No,0.365,Medium
+RM201,Research & Development,Manufacturing Director,4298,No,0.268,Low
+RM213,Sales,Sales Executive,9981,No,0.336,Low
+RM319,Research & Development,Research Scientist,2478,No,0.662,High
+RM321,Sales,Sales Executive,4478,No,0.469,Medium
+RM332,Sales,Sales Executive,6349,No,0.254,Low
+RM340,Sales,Sales Executive,6214,No,0.176,Low
+RM374,Research & Development,Laboratory Technician,3816,No,0.231,Low
+RM486,Research & Development,Research Scientist,2187,No,0.219,Low
+RM496,Sales,Sales Representative,3041,Yes,0.208,Low
+RM513,Research & Development,Research Scientist,2045,No,0.42,Medium
+RM522,Sales,Sales Executive,4647,No,0.198,Low
+RM531,Research & Development,Manufacturing Director,7412,No,0.215,Low
+RM538,Research & Development,Manufacturing Director,8793,No,0.149,Low
+RM555,Research & Development,Healthcare Representative,6811,No,0.334,Low
+RM577,Sales,Sales Executive,4342,No,0.213,Low
+RM611,Research & Development,Research Director,12808,No,0.204,Low
+RM616,Research & Development,Research Scientist,1706,No,0.294,Low
+RM671,Research & Development,Research Scientist,2318,No,0.737,High
+RM718,Research & Development,Laboratory Technician,2811,No,0.342,Low
+RM740,Research & Development,Manufacturing Director,4227,No,0.18,Low
+RM787,Research & Development,Laboratory Technician,4621,No,0.239,Low
+RM834,Research & Development,Research Scientist,2539,No,0.232,Low
+RM890,Research & Development,Research Scientist,2235,No,0.545,Medium
+RM903,Research & Development,Research Scientist,2517,No,0.215,Low
+RM971,Sales,Sales Representative,2534,No,0.443,Medium
+RM975,Sales,Sales Executive,5071,No,0.382,Medium
+RM997,Sales,Sales Executive,5769,No,0.499,Medium
+RM998,Research & Development,Research Scientist,2394,Yes,0.623,Medium
+RM1018,Research & Development,Laboratory Technician,2099,No,0.371,Medium
+RM1150,Research & Development,Laboratory Technician,4066,No,0.266,Low
+RM1170,Research & Development,Research Scientist,3517,No,0.339,Low
+RM1171,Research & Development,Research Scientist,2580,No,0.336,Low
+RM1249,Research & Development,Research Scientist,3445,No,0.259,Low
+RM1318,Research & Development,Laboratory Technician,2379,No,0.657,High
+RM1329,Sales,Sales Representative,3540,No,0.21,Low
+RM1335,Research & Development,Research Scientist,4774,No,0.21,Low
+RM1351,Sales,Sales Executive,6500,No,0.254,Low
+RM1368,Research & Development,Research Scientist,2226,No,0.285,Low
+RM1380,Human Resources,Human Resources,2863,Yes,0.755,High
+RM1394,Sales,Sales Executive,4105,No,0.248,Low
+RM1468,Research & Development,Manufacturing Director,6142,No,0.202,Low
+RM015,Research & Development,Laboratory Technician,2028,Yes,0.724,High
+RM052,Research & Development,Laboratory Technician,3441,Yes,0.617,Medium
+RM098,Sales,Sales Executive,4221,No,0.206,Low
+RM163,Research & Development,Research Scientist,2713,No,0.213,Low
+RM265,Research & Development,Laboratory Technician,3485,Yes,0.506,Medium
+RM273,Research & Development,Research Scientist,2070,No,0.158,Low
+RM290,Research & Development,Research Scientist,3310,No,0.247,Low
+RM303,Research & Development,Healthcare Representative,5661,No,0.299,Low
+RM324,Research & Development,Research Scientist,3464,Yes,0.535,Medium
+RM375,Sales,Sales Executive,5253,No,0.223,Low
+RM541,Research & Development,Research Scientist,2216,Yes,0.595,Medium
+RM599,Research & Development,Research Scientist,4382,Yes,0.335,Low
+RM613,Sales,Sales Executive,4779,No,0.463,Medium
+RM630,Human Resources,Human Resources,4936,No,0.187,Low
+RM660,Sales,Sales Executive,4908,No,0.362,Medium
+RM669,Research & Development,Research Scientist,2377,No,0.3,Low
+RM765,Sales,Sales Representative,1052,No,0.627,Medium
+RM781,Research & Development,Healthcare Representative,8722,Yes,0.323,Low
+RM789,Research & Development,Research Scientist,3660,No,0.198,Low
+RM794,Research & Development,Laboratory Technician,2207,No,0.323,Low
+RM801,Research & Development,Laboratory Technician,2596,Yes,0.589,Medium
+RM810,Research & Development,Manufacturing Director,7655,No,0.13,Low
+RM820,Research & Development,Research Scientist,3201,No,0.354,Medium
+RM828,Research & Development,Research Scientist,2703,No,0.586,Medium
+RM843,Research & Development,Laboratory Technician,2515,Yes,0.739,High
+RM869,Research & Development,Laboratory Technician,3196,No,0.245,Low
+RM922,Research & Development,Laboratory Technician,2154,No,0.693,High
+RM930,Research & Development,Laboratory Technician,3867,No,0.53,Medium
+RM934,Research & Development,Research Scientist,2080,No,0.453,Medium
+RM945,Research & Development,Laboratory Technician,6674,No,0.232,Low
+RM985,Sales,Sales Executive,4724,No,0.261,Low
+RM1042,Sales,Sales Executive,8463,No,0.282,Low
+RM1057,Sales,Sales Representative,2909,Yes,0.359,Medium
+RM1069,Research & Development,Laboratory Technician,2561,Yes,0.663,High
+RM1070,Research & Development,Research Scientist,1563,No,0.558,Medium
+RM1071,Sales,Sales Executive,4898,No,0.355,Medium
+RM1074,Research & Development,Manufacturing Director,6549,No,0.186,Low
+RM1137,Research & Development,Laboratory Technician,2408,Yes,0.698,High
+RM1152,Research & Development,Manufacturing Director,4877,No,0.242,Low
+RM1284,Research & Development,Research Scientist,2044,No,0.205,Low
+RM1308,Research & Development,Research Scientist,3591,No,0.167,Low
+RM1324,Human Resources,Human Resources,2706,No,0.209,Low
+RM1338,Sales,Sales Representative,2856,No,0.495,Medium
+RM1365,Sales,Sales Executive,6834,No,0.267,Low
+RM1370,Sales,Sales Executive,9854,Yes,0.607,Medium
+RM1382,Research & Development,Research Scientist,2144,No,0.381,Medium
+RM1391,Research & Development,Laboratory Technician,2367,Yes,0.331,Low
+RM012,Research & Development,Laboratory Technician,4193,No,0.404,Medium
+RM016,Research & Development,Manufacturing Director,9980,No,0.196,Low
+RM156,Research & Development,Manufacturing Director,4319,No,0.179,Low
+RM218,Research & Development,Research Scientist,2058,Yes,0.302,Low
+RM228,Sales,Sales Executive,7918,No,0.165,Low
+RM230,Research & Development,Research Scientist,2389,Yes,0.577,Medium
+RM266,Sales,Sales Executive,6644,No,0.358,Medium
+RM283,Sales,Sales Executive,4554,No,0.31,Low
+RM337,Research & Development,Laboratory Technician,2119,Yes,0.539,Medium
+RM338,Research & Development,Laboratory Technician,3983,No,0.351,Medium
+RM344,Sales,Sales Executive,8268,No,0.224,Low
+RM350,Sales,Sales Executive,4649,No,0.187,Low
+RM372,Research & Development,Research Scientist,2201,No,0.357,Medium
+RM421,Research & Development,Research Director,11935,No,0.184,Low
+RM422,Research & Development,Research Scientist,2546,Yes,0.426,Medium
+RM455,Research & Development,Manufacturing Director,4262,No,0.181,Low
+RM508,Sales,Sales Executive,5561,No,0.165,Low
+RM520,Research & Development,Research Scientist,2720,No,0.172,Low
+RM547,Sales,Sales Representative,2642,No,0.767,High
+RM556,Sales,Sales Representative,2297,No,0.345,Low
+RM573,Research & Development,Healthcare Representative,4335,No,0.25,Low
+RM590,Research & Development,Laboratory Technician,2319,Yes,0.734,High
+RM595,Research & Development,Research Scientist,2700,No,0.166,Low
+RM646,Sales,Sales Representative,2800,Yes,0.499,Medium
+RM658,Research & Development,Laboratory Technician,2532,No,0.349,Low
+RM698,Sales,Sales Representative,2157,No,0.329,Low
+RM712,Research & Development,Research Scientist,2404,Yes,0.825,High
+RM809,Research & Development,Research Scientist,2514,No,0.215,Low
+RM824,Research & Development,Research Scientist,3291,No,0.215,Low
+RM826,Research & Development,Manufacturing Director,5056,No,0.201,Low
+RM837,Sales,Sales Executive,7336,Yes,0.15,Low
+RM853,Research & Development,Laboratory Technician,3131,No,0.199,Low
+RM860,Research & Development,Research Scientist,2168,No,0.501,Medium
+RM894,Research & Development,Research Scientist,3760,No,0.177,Low
+RM904,Research & Development,Healthcare Representative,6623,No,0.263,Low
+RM906,Research & Development,Research Director,16124,No,0.065,Low
+RM933,Research & Development,Laboratory Technician,3339,Yes,0.361,Medium
+RM1006,Human Resources,Human Resources,7988,No,0.362,Medium
+RM1008,Research & Development,Healthcare Representative,7553,Yes,0.368,Medium
+RM1058,Sales,Sales Executive,5765,Yes,0.501,Medium
+RM1064,Sales,Sales Executive,8620,No,0.163,Low
+RM1073,Research & Development,Laboratory Technician,3180,No,0.234,Low
+RM1078,Research & Development,Research Scientist,2362,Yes,0.415,Medium
+RM1091,Research & Development,Healthcare Representative,9715,No,0.199,Low
+RM1105,Research & Development,Research Scientist,2451,No,0.447,Medium
+RM1123,Research & Development,Laboratory Technician,4723,No,0.422,Medium
+RM1126,Research & Development,Healthcare Representative,8853,No,0.163,Low
+RM1173,Sales,Sales Executive,5869,No,0.467,Medium
+RM1189,Sales,Sales Executive,4187,No,0.291,Low
+RM1220,Research & Development,Laboratory Technician,2974,No,0.201,Low
+RM1250,Sales,Sales Representative,2760,Yes,0.516,Medium
+RM1251,Research & Development,Healthcare Representative,6294,No,0.364,Medium
+RM1259,Research & Development,Research Scientist,2109,No,0.55,Medium
+RM1314,Human Resources,Human Resources,2335,Yes,0.713,High
+RM1319,Research & Development,Laboratory Technician,3812,No,0.207,Low
+RM1325,Research & Development,Healthcare Representative,6384,No,0.222,Low
+RM1330,Human Resources,Human Resources,2804,No,0.576,Medium
+RM1333,Research & Development,Research Scientist,2439,Yes,0.88,High
+RM1344,Research & Development,Laboratory Technician,2062,No,0.507,Medium
+RM1366,Sales,Sales Representative,1091,Yes,0.832,High
+RM1388,Research & Development,Healthcare Representative,5373,No,0.169,Low
+RM1443,Research & Development,Research Scientist,4787,Yes,0.447,Medium
+RM1460,Research & Development,Laboratory Technician,4025,No,0.365,Medium
+RM1461,Research & Development,Research Scientist,3785,No,0.411,Medium
+RM033,Research & Development,Laboratory Technician,2206,No,0.353,Medium
+RM045,Research & Development,Laboratory Technician,4011,No,0.244,Low
+RM081,Research & Development,Laboratory Technician,5126,No,0.274,Low
+RM089,Research & Development,Healthcare Representative,4152,No,0.121,Low
+RM093,Sales,Sales Executive,5209,No,0.146,Low
+RM121,Research & Development,Research Scientist,2613,No,0.299,Low
+RM168,Sales,Sales Executive,9419,No,0.221,Low
+RM174,Research & Development,Laboratory Technician,3072,No,0.165,Low
+RM212,Research & Development,Manufacturing Director,8474,No,0.222,Low
+RM215,Research & Development,Research Scientist,2657,Yes,0.603,Medium
+RM217,Sales,Sales Executive,6696,Yes,0.401,Medium
+RM325,Research & Development,Research Scientist,5775,No,0.13,Low
+RM339,Sales,Sales Executive,6118,No,0.113,Low
+RM355,Sales,Sales Executive,4736,No,0.552,Medium
+RM382,Sales,Sales Representative,2476,No,0.512,Medium
+RM386,Research & Development,Research Scientist,2285,Yes,0.783,High
+RM403,Sales,Sales Executive,6577,No,0.332,Low
+RM411,Research & Development,Manufacturing Director,6091,No,0.174,Low
+RM420,Research & Development,Laboratory Technician,2097,No,0.267,Low
+RM424,Sales,Sales Executive,8412,No,0.36,Medium
+RM427,Research & Development,Laboratory Technician,2564,No,0.355,Medium
+RM438,Sales,Sales Representative,2983,No,0.473,Medium
+RM481,Sales,Sales Representative,2033,Yes,0.647,Medium
+RM502,Research & Development,Research Scientist,2083,No,0.489,Medium
+RM546,Sales,Sales Executive,5304,No,0.238,Low
+RM582,Research & Development,Laboratory Technician,3833,No,0.207,Low
+RM603,Research & Development,Manufacturing Director,6877,No,0.403,Medium
+RM624,Research & Development,Research Scientist,3761,No,0.225,Low
+RM703,Sales,Sales Executive,7264,No,0.337,Low
+RM721,Research & Development,Research Scientist,2132,Yes,0.676,High
+RM731,Research & Development,Research Director,11416,No,0.203,Low
+RM733,Research & Development,Laboratory Technician,2422,Yes,0.369,Medium
+RM783,Research & Development,Manufacturing Director,9957,No,0.17,Low
+RM845,Sales,Sales Executive,6578,No,0.248,Low
+RM866,Sales,Sales Executive,4115,No,0.264,Low
+RM875,Research & Development,Laboratory Technician,3491,No,0.202,Low
+RM887,Research & Development,Research Scientist,3579,No,0.214,Low
+RM932,Research & Development,Manufacturing Director,4695,No,0.344,Low
+RM942,Research & Development,Laboratory Technician,4627,No,0.217,Low
+RM949,Research & Development,Manager,11916,No,0.281,Low
+RM1014,Sales,Sales Executive,4779,No,0.239,Low
+RM1050,Sales,Sales Executive,5301,No,0.366,Medium
+RM1053,Research & Development,Research Scientist,1274,No,0.475,Medium
+RM1065,Human Resources,Human Resources,2064,No,0.244,Low
+RM1107,Sales,Sales Executive,9714,Yes,0.13,Low
+RM1110,Sales,Sales Executive,9250,No,0.239,Low
+RM1142,Research & Development,Research Scientist,2141,No,0.215,Low
+RM1234,Research & Development,Research Scientist,2862,No,0.148,Low
+RM1245,Research & Development,Research Scientist,4968,No,0.323,Low
+RM1247,Human Resources,Human Resources,2180,Yes,0.366,Medium
+RM1252,Sales,Sales Executive,7140,No,0.184,Low
+RM1260,Research & Development,Healthcare Representative,5294,No,0.121,Low
+RM1297,Research & Development,Manufacturing Director,9667,No,0.268,Low
+RM1339,Sales,Sales Representative,1081,Yes,0.728,High
+RM1413,Research & Development,Laboratory Technician,3748,No,0.184,Low
+RM013,Research & Development,Research Scientist,2911,No,0.212,Low
+RM059,Research & Development,Laboratory Technician,5915,No,0.141,Low
+RM125,Sales,Sales Executive,6172,Yes,0.445,Medium
+RM133,Sales,Sales Executive,4559,Yes,0.426,Medium
+RM181,Research & Development,Research Scientist,3929,No,0.395,Medium
+RM225,Research & Development,Manufacturing Director,4345,No,0.136,Low
+RM246,Research & Development,Research Director,13675,No,0.26,Low
+RM260,Research & Development,Laboratory Technician,3479,Yes,0.353,Medium
+RM267,Research & Development,Healthcare Representative,5582,No,0.182,Low
+RM293,Sales,Sales Representative,2789,No,0.509,Medium
+RM304,Sales,Sales Executive,6929,No,0.268,Low
+RM310,Research & Development,Research Scientist,4821,No,0.291,Low
+RM311,Human Resources,Human Resources,6410,No,0.396,Medium
+RM313,Research & Development,Research Scientist,2695,No,0.48,Medium
+RM322,Sales,Sales Executive,7547,No,0.171,Low
+RM326,Research & Development,Manufacturing Director,8943,No,0.166,Low
+RM343,Research & Development,Manufacturing Director,7143,No,0.284,Low
+RM370,Research & Development,Research Scientist,2657,No,0.689,High
+RM395,Research & Development,Manufacturing Director,4306,No,0.19,Low
+RM400,Research & Development,Laboratory Technician,2218,No,0.311,Low
+RM435,Research & Development,Manufacturing Director,10648,No,0.122,Low
+RM440,Research & Development,Healthcare Representative,9824,Yes,0.446,Medium
+RM451,Sales,Sales Executive,6582,No,0.473,Medium
+RM457,Sales,Manager,11557,No,0.16,Low
+RM483,Sales,Sales Executive,4233,Yes,0.358,Medium
+RM485,Sales,Sales Executive,5460,No,0.149,Low
+RM645,Research & Development,Research Scientist,2356,No,0.445,Medium
+RM676,Sales,Sales Representative,2329,No,0.403,Medium
+RM680,Sales,Sales Executive,6932,No,0.237,Low
+RM691,Research & Development,Healthcare Representative,5855,No,0.225,Low
+RM710,Research & Development,Research Scientist,2321,Yes,0.632,Medium
+RM727,Research & Development,Manufacturing Director,4148,No,0.21,Low
+RM819,Sales,Sales Representative,2791,No,0.372,Medium
+RM832,Research & Development,Laboratory Technician,2610,Yes,0.216,Low
+RM896,Research & Development,Healthcare Representative,6833,No,0.337,Low
+RM897,Research & Development,Healthcare Representative,6812,No,0.342,Low
+RM951,Sales,Sales Executive,9852,No,0.321,Low
+RM953,Sales,Sales Representative,2302,Yes,0.677,High
+RM981,Sales,Sales Representative,2785,Yes,0.666,High
+RM986,Research & Development,Manufacturing Director,6179,Yes,0.218,Low
+RM1013,Sales,Sales Representative,1359,Yes,0.833,High
+RM1015,Research & Development,Research Director,16422,No,0.308,Low
+RM1017,Research & Development,Research Scientist,1261,Yes,0.629,Medium
+RM1031,Sales,Sales Executive,10793,No,0.258,Low
+RM1034,Research & Development,Manufacturing Director,7446,Yes,0.237,Low
+RM1036,Human Resources,Human Resources,2109,No,0.404,Medium
+RM1037,Research & Development,Laboratory Technician,3722,Yes,0.442,Medium
+RM1086,Research & Development,Research Scientist,4084,Yes,0.338,Low
+RM1145,Sales,Sales Executive,5332,No,0.392,Medium
+RM1192,Sales,Sales Executive,5476,No,0.2,Low
+RM1228,Research & Development,Laboratory Technician,3477,No,0.174,Low
+RM1240,Research & Development,Manufacturing Director,5238,No,0.222,Low
+RM1248,Sales,Sales Executive,8346,No,0.178,Low
+RM1258,Sales,Sales Executive,8161,Yes,0.354,Medium
+RM1275,Sales,Sales Executive,5468,No,0.27,Low
+RM1307,Sales,Sales Executive,9637,No,0.275,Low
+RM1313,Human Resources,Human Resources,2956,Yes,0.452,Medium
+RM1342,Research & Development,Laboratory Technician,4197,No,0.185,Low
+RM1359,Sales,Sales Executive,6583,No,0.259,Low
+RM1361,Research & Development,Laboratory Technician,3978,No,0.316,Low
+RM1383,Research & Development,Research Scientist,3065,No,0.414,Medium
+RM1390,Research & Development,Research Scientist,5003,No,0.223,Low
+RM1396,Sales,Sales Executive,5617,Yes,0.369,Medium
+RM1403,Research & Development,Laboratory Technician,1129,No,0.65,Medium
+RM1406,Research & Development,Research Director,11031,No,0.127,Low
+RM1418,Sales,Sales Representative,3067,No,0.347,Low
+RM1464,Research & Development,Manufacturing Director,9936,No,0.296,Low
+RM006,Research & Development,Laboratory Technician,3068,No,0.282,Low
+RM017,Research & Development,Research Scientist,3298,No,0.321,Low
+RM061,Research & Development,Manufacturing Director,6162,No,0.165,Low
+RM095,Sales,Sales Executive,5010,No,0.278,Low
+RM102,Research & Development,Research Scientist,2956,No,0.627,Medium
+RM155,Sales,Sales Executive,8998,No,0.292,Low
+RM170,Research & Development,Research Scientist,3038,No,0.333,Low
+RM239,Sales,Sales Representative,3931,No,0.229,Low
+RM240,Research & Development,Laboratory Technician,3730,Yes,0.466,Medium
+RM242,Sales,Sales Executive,4465,No,0.326,Low
+RM261,Research & Development,Laboratory Technician,2794,No,0.381,Medium
+RM263,Research & Development,Laboratory Technician,2176,No,0.365,Medium
+RM307,Sales,Sales Executive,5484,No,0.148,Low
+RM320,Sales,Sales Executive,5228,No,0.413,Medium
+RM323,Research & Development,Research Scientist,5055,No,0.261,Low
+RM352,Research & Development,Laboratory Technician,2370,No,0.186,Low
+RM470,Sales,Sales Executive,4707,Yes,0.262,Low
+RM501,Research & Development,Research Scientist,6322,No,0.251,Low
+RM528,Sales,Sales Executive,5396,No,0.191,Low
+RM532,Research & Development,Research Director,11159,No,0.157,Low
+RM559,Research & Development,Laboratory Technician,5309,No,0.214,Low
+RM601,Research & Development,Manufacturing Director,6162,No,0.09,Low
+RM623,Sales,Sales Executive,4403,No,0.17,Low
+RM627,Research & Development,Research Scientist,5175,No,0.114,Low
+RM638,Research & Development,Laboratory Technician,2314,No,0.277,Low
+RM642,Sales,Sales Executive,6524,No,0.16,Low
+RM657,Research & Development,Laboratory Technician,2795,Yes,0.778,High
+RM683,Research & Development,Laboratory Technician,2332,No,0.411,Medium
+RM693,Research & Development,Manufacturing Director,6725,No,0.173,Low
+RM757,Research & Development,Laboratory Technician,4025,No,0.34,Low
+RM851,Sales,Sales Representative,2827,No,0.454,Medium
+RM881,Research & Development,Laboratory Technician,2743,No,0.436,Medium
+RM882,Research & Development,Research Scientist,4998,No,0.383,Medium
+RM936,Sales,Sales Executive,6209,No,0.141,Low
+RM940,Research & Development,Laboratory Technician,4883,Yes,0.086,Low
+RM992,Sales,Sales Executive,4078,No,0.329,Low
+RM1027,Sales,Sales Executive,9204,No,0.222,Low
+RM1076,Research & Development,Manager,11244,No,0.236,Low
+RM1102,Research & Development,Research Scientist,5878,No,0.158,Low
+RM1114,Research & Development,Research Scientist,4087,No,0.109,Low
+RM1140,Research & Development,Research Scientist,3312,No,0.123,Low
+RM1191,Research & Development,Research Scientist,5470,No,0.105,Low
+RM1206,Research & Development,Laboratory Technician,1393,Yes,0.525,Medium
+RM1227,Research & Development,Research Scientist,3433,No,0.26,Low
+RM1238,Sales,Sales Executive,6735,Yes,0.444,Medium
+RM1242,Sales,Sales Executive,9610,No,0.282,Low
+RM1261,Research & Development,Research Scientist,2718,No,0.323,Low
+RM1320,Sales,Sales Executive,4648,No,0.47,Medium
+RM1327,Sales,Sales Executive,9907,Yes,0.585,Medium
+RM1376,Research & Development,Research Scientist,2432,Yes,0.682,High
+RM1389,Research & Development,Healthcare Representative,6667,No,0.181,Low
+RM1395,Research & Development,Manufacturing Director,9679,No,0.254,Low
+RM1427,Research & Development,Laboratory Technician,2837,No,0.374,Medium
+RM1429,Sales,Sales Representative,2269,No,0.317,Low
+RM1432,Sales,Sales Executive,10422,No,0.16,Low
+RM1450,Research & Development,Research Scientist,2439,No,0.391,Medium
+RM004,Research & Development,Research Scientist,2909,No,0.464,Medium
+RM040,Sales,Sales Executive,5376,No,0.126,Low
+RM056,Research & Development,Research Director,13458,No,0.403,Medium
+RM122,Sales,Sales Executive,6146,No,0.21,Low
+RM177,Research & Development,Research Scientist,2500,No,0.331,Low
+RM186,Research & Development,Research Scientist,2756,No,0.137,Low
+RM222,Research & Development,Research Scientist,2622,No,0.404,Medium
+RM235,Research & Development,Laboratory Technician,2436,Yes,0.514,Medium
+RM237,Research & Development,Laboratory Technician,2707,Yes,0.252,Low
+RM247,Research & Development,Research Scientist,2911,No,0.164,Low
+RM314,Research & Development,Manager,11878,No,0.156,Low
+RM329,Sales,Sales Executive,4682,No,0.382,Medium
+RM364,Sales,Sales Representative,2851,Yes,0.713,High
+RM436,Research & Development,Manager,13610,Yes,0.322,Low
+RM437,Research & Development,Laboratory Technician,3408,Yes,0.24,Low
+RM456,Research & Development,Research Director,16184,No,0.118,Low
+RM500,Sales,Sales Executive,7104,No,0.279,Low
+RM510,Research & Development,Healthcare Representative,7725,No,0.107,Low
+RM515,Research & Development,Research Scientist,3348,Yes,0.632,Medium
+RM563,Research & Development,Research Scientist,2686,Yes,0.421,Medium
+RM591,Research & Development,Research Director,11691,No,0.159,Low
+RM592,Sales,Sales Executive,5324,Yes,0.532,Medium
+RM620,Sales,Sales Executive,4037,No,0.171,Low
+RM656,Human Resources,Human Resources,2277,No,0.516,Medium
+RM674,Research & Development,Research Scientist,2799,No,0.715,High
+RM695,Research & Development,Healthcare Representative,6949,No,0.197,Low
+RM711,Sales,Manager,17444,No,0.243,Low
+RM713,Research & Development,Research Scientist,3452,No,0.319,Low
+RM716,Research & Development,Healthcare Representative,5488,No,0.18,Low
+RM755,Sales,Sales Representative,2342,No,0.522,Medium
+RM791,Research & Development,Healthcare Representative,7119,No,0.116,Low
+RM793,Research & Development,Research Scientist,4508,Yes,0.221,Low
+RM799,Research & Development,Research Scientist,2313,Yes,0.722,High
+RM803,Sales,Sales Executive,4302,No,0.208,Low
+RM830,Sales,Sales Executive,8224,Yes,0.564,Medium
+RM864,Human Resources,Human Resources,3600,No,0.162,Low
+RM873,Sales,Sales Executive,4539,No,0.222,Low
+RM884,Research & Development,Research Scientist,2781,No,0.136,Low
+RM909,Sales,Sales Executive,8380,No,0.183,Low
+RM991,Sales,Sales Executive,9998,No,0.323,Low
+RM1048,Sales,Sales Executive,4373,No,0.206,Low
+RM1067,Research & Development,Laboratory Technician,3838,No,0.229,Low
+RM1075,Research & Development,Healthcare Representative,6388,No,0.419,Medium
+RM1092,Research & Development,Manufacturing Director,4320,No,0.268,Low
+RM1096,Research & Development,Laboratory Technician,5207,No,0.251,Low
+RM1106,Sales,Sales Executive,6392,No,0.294,Low
+RM1190,Sales,Sales Executive,5505,No,0.099,Low
+RM1199,Sales,Sales Executive,5368,No,0.225,Low
+RM1211,Research & Development,Laboratory Technician,2028,No,0.195,Low
+RM1254,Sales,Sales Executive,5147,No,0.304,Low
+RM1256,Sales,Sales Executive,8564,Yes,0.673,High
+RM1266,Research & Development,Research Scientist,3055,No,0.15,Low
+RM1283,Research & Development,Research Scientist,3143,No,0.21,Low
+RM1364,Sales,Sales Executive,5487,No,0.249,Low
+RM1399,Research & Development,Healthcare Representative,5968,No,0.112,Low
+RM1416,Research & Development,Laboratory Technician,2008,No,0.527,Medium
+RM1426,Research & Development,Healthcare Representative,4878,No,0.341,Low
+RM014,Research & Development,Laboratory Technician,2661,No,0.264,Low
+RM047,Sales,Sales Executive,4568,No,0.359,Medium
+RM085,Research & Development,Manufacturing Director,4325,No,0.246,Low
+RM104,Research & Development,Research Scientist,4809,No,0.145,Low
+RM112,Research & Development,Laboratory Technician,6074,Yes,0.354,Medium
+RM115,Research & Development,Research Scientist,4505,No,0.181,Low
+RM117,Research & Development,Manager,11631,No,0.162,Low
+RM160,Sales,Sales Representative,2231,No,0.336,Low
+RM182,Research & Development,Research Scientist,2311,No,0.257,Low
+RM189,Research & Development,Manufacturing Director,9547,No,0.143,Low
+RM203,Research & Development,Research Scientist,3815,No,0.42,Medium
+RM248,Research & Development,Manufacturing Director,5957,No,0.124,Low
+RM379,Sales,Sales Executive,5304,Yes,0.567,Medium
+RM394,Sales,Sales Executive,6538,No,0.186,Low
+RM416,Sales,Sales Representative,2351,Yes,0.438,Medium
+RM433,Research & Development,Research Scientist,2768,No,0.184,Low
+RM441,Human Resources,Human Resources,9950,Yes,0.376,Medium
+RM463,Sales,Sales Executive,5337,No,0.223,Low
+RM482,Research & Development,Research Scientist,3622,No,0.347,Low
+RM495,Sales,Sales Representative,2579,No,0.473,Medium
+RM504,Research & Development,Research Scientist,2691,No,0.172,Low
+RM525,Research & Development,Healthcare Representative,8621,No,0.198,Low
+RM550,Research & Development,Healthcare Representative,6142,No,0.187,Low
+RM561,Research & Development,Manufacturing Director,5121,No,0.201,Low
+RM568,Sales,Sales Executive,6274,No,0.234,Low
+RM575,Research & Development,Research Scientist,3280,No,0.146,Low
+RM580,Research & Development,Research Scientist,4381,No,0.211,Low
+RM584,Sales,Sales Executive,6500,No,0.227,Low
+RM607,Research & Development,Research Scientist,2553,No,0.357,Medium
+RM614,Human Resources,Human Resources,3737,No,0.21,Low
+RM672,Research & Development,Laboratory Technician,2008,No,0.472,Medium
+RM758,Sales,Sales Executive,9725,No,0.203,Low
+RM764,Sales,Sales Representative,2220,No,0.647,Medium
+RM795,Research & Development,Healthcare Representative,7756,No,0.335,Low
+RM804,Research & Development,Research Scientist,2979,No,0.233,Low
+RM823,Research & Development,Manufacturing Director,4033,No,0.249,Low
+RM835,Sales,Sales Executive,5714,No,0.251,Low
+RM848,Research & Development,Healthcare Representative,5343,No,0.183,Low
+RM907,Research & Development,Research Scientist,2585,No,0.523,Medium
+RM918,Sales,Sales Executive,4538,No,0.525,Medium
+RM921,Research & Development,Laboratory Technician,4444,No,0.124,Low
+RM924,Human Resources,Human Resources,4490,No,0.176,Low
+RM959,Research & Development,Healthcare Representative,8500,No,0.147,Low
+RM965,Sales,Sales Executive,6125,No,0.272,Low
+RM978,Research & Development,Research Scientist,2029,No,0.323,Low
+RM980,Research & Development,Laboratory Technician,5429,No,0.231,Low
+RM984,Research & Development,Healthcare Representative,6687,No,0.141,Low
+RM1016,Research & Development,Research Scientist,2996,No,0.218,Low
+RM1028,Research & Development,Laboratory Technician,3294,No,0.2,Low
+RM1040,Human Resources,Human Resources,2742,Yes,0.366,Medium
+RM1049,Sales,Sales Executive,4759,No,0.277,Low
+RM1056,Research & Development,Research Director,17007,No,0.155,Low
+RM1059,Sales,Sales Executive,4599,Yes,0.369,Medium
+RM1085,Sales,Sales Executive,7083,No,0.396,Medium
+RM1088,Sales,Sales Representative,2308,No,0.423,Medium
+RM1116,Research & Development,Research Scientist,2972,No,0.595,Medium
+RM1118,Research & Development,Research Scientist,5484,No,0.182,Low
+RM1132,Research & Development,Healthcare Representative,5063,No,0.228,Low
+RM1147,Research & Development,Manufacturing Director,4724,No,0.171,Low
+RM1180,Research & Development,Research Scientist,5433,No,0.096,Low
+RM1209,Research & Development,Laboratory Technician,3986,No,0.087,Low
+RM1213,Research & Development,Research Scientist,2929,No,0.236,Low
+RM1253,Research & Development,Research Scientist,2932,No,0.365,Medium
+RM1268,Sales,Sales Executive,4001,No,0.178,Low
+RM1271,Sales,Sales Executive,6029,No,0.34,Low
+RM1291,Research & Development,Laboratory Technician,5346,Yes,0.118,Low
+RM1301,Sales,Sales Executive,6799,No,0.086,Low
+RM1343,Sales,Sales Executive,9713,No,0.301,Low
+RM1354,Research & Development,Research Scientist,2307,Yes,0.539,Medium
+RM1360,Sales,Sales Executive,8103,No,0.353,Medium
+RM1369,Research & Development,Research Scientist,5747,No,0.285,Low
+RM1385,Sales,Sales Executive,9888,No,0.311,Low
+RM1386,Sales,Sales Executive,8628,No,0.198,Low
+RM1447,Sales,Sales Executive,6712,No,0.223,Low
+RM1470,Research & Development,Laboratory Technician,4404,No,0.234,Low
+RM011,Research & Development,Laboratory Technician,2426,No,0.202,Low
+RM038,Sales,Sales Representative,2014,No,0.33,Low
+RM041,Research & Development,Laboratory Technician,1951,No,0.417,Medium
+RM050,Research & Development,Laboratory Technician,2269,No,0.335,Low
+RM054,Research & Development,Healthcare Representative,9884,No,0.265,Low
+RM057,Sales,Sales Executive,9069,No,0.253,Low
+RM058,Research & Development,Laboratory Technician,4014,No,0.432,Medium
+RM069,Research & Development,Research Scientist,2194,No,0.288,Low
+RM082,Research & Development,Research Scientist,2859,No,0.28,Low
+RM152,Sales,Sales Executive,7295,No,0.142,Low
+RM193,Research & Development,Manufacturing Director,5916,Yes,0.399,Medium
+RM197,Research & Development,Laboratory Technician,4425,No,0.226,Low
+RM229,Sales,Sales Executive,8789,No,0.213,Low
+RM277,Research & Development,Manager,11996,No,0.143,Low
+RM298,Sales,Sales Executive,8020,No,0.211,Low
+RM345,Research & Development,Manufacturing Director,8095,No,0.148,Low
+RM373,Research & Development,Healthcare Representative,6540,No,0.298,Low
+RM431,Research & Development,Laboratory Technician,4230,No,0.337,Low
+RM439,Research & Development,Healthcare Representative,7632,No,0.347,Low
+RM448,Sales,Sales Executive,4717,No,0.266,Low
+RM462,Sales,Sales Executive,4859,No,0.274,Low
+RM484,Research & Development,Laboratory Technician,3681,No,0.371,Medium
+RM509,Research & Development,Research Scientist,6646,No,0.171,Low
+RM516,Research & Development,Laboratory Technician,1281,No,0.445,Medium
+RM558,Research & Development,Healthcare Representative,5093,No,0.216,Low
+RM581,Sales,Sales Representative,2572,No,0.383,Medium
+RM597,Research & Development,Research Scientist,2506,No,0.254,Low
+RM612,Research & Development,Manufacturing Director,10221,No,0.117,Low
+RM621,Research & Development,Research Scientist,2559,No,0.312,Low
+RM636,Research & Development,Manufacturing Director,10685,No,0.084,Low
+RM637,Research & Development,Research Scientist,2022,Yes,0.474,Medium
+RM648,Research & Development,Manufacturing Director,10903,No,0.248,Low
+RM677,Research & Development,Healthcare Representative,4014,No,0.217,Low
+RM699,Sales,Sales Executive,4601,No,0.267,Low
+RM705,Sales,Sales Executive,7823,No,0.122,Low
+RM726,Research & Development,Laboratory Technician,3743,Yes,0.388,Medium
+RM730,Research & Development,Healthcare Representative,10388,No,0.236,Low
+RM741,Research & Development,Laboratory Technician,3917,No,0.205,Low
+RM792,Sales,Sales Executive,9582,Yes,0.462,Medium
+RM821,Sales,Sales Executive,4968,No,0.197,Low
+RM836,Human Resources,Human Resources,4323,No,0.347,Low
+RM841,Research & Development,Laboratory Technician,2258,No,0.222,Low
+RM847,Research & Development,Manufacturing Director,10274,No,0.104,Low
+RM849,Research & Development,Laboratory Technician,2376,No,0.247,Low
+RM871,Sales,Sales Executive,8966,No,0.354,Medium
+RM889,Sales,Sales Executive,10377,No,0.301,Low
+RM925,Research & Development,Research Scientist,3506,No,0.378,Medium
+RM962,Research & Development,Research Scientist,4249,No,0.31,Low
+RM974,Research & Development,Laboratory Technician,5363,No,0.166,Low
+RM982,Sales,Sales Executive,4614,Yes,0.39,Medium
+RM1003,Research & Development,Manufacturing Director,9362,No,0.218,Low
+RM1060,Sales,Sales Representative,2404,No,0.419,Medium
+RM1082,Research & Development,Healthcare Representative,8606,No,0.153,Low
+RM1101,Sales,Sales Representative,2430,No,0.233,Low
+RM1109,Research & Development,Laboratory Technician,2450,No,0.387,Medium
+RM1111,Research & Development,Laboratory Technician,2074,Yes,0.628,Medium
+RM1124,Research & Development,Healthcare Representative,6142,No,0.357,Medium
+RM1131,Research & Development,Laboratory Technician,3407,No,0.172,Low
+RM1135,Research & Development,Laboratory Technician,2690,No,0.312,Low
+RM1151,Research & Development,Research Scientist,5208,No,0.203,Low
+RM1158,Research & Development,Healthcare Representative,4148,No,0.07,Low
+RM1163,Sales,Sales Executive,10306,Yes,0.281,Low
+RM1168,Sales,Sales Executive,5440,Yes,0.49,Medium
+RM1187,Sales,Sales Executive,4581,Yes,0.34,Low
+RM1216,Research & Development,Research Scientist,4930,No,0.41,Medium
+RM1233,Research & Development,Manufacturing Director,6883,No,0.107,Low
+RM1282,Sales,Sales Executive,5813,Yes,0.506,Medium
+RM1289,Research & Development,Manufacturing Director,5762,No,0.062,Low
+RM1303,Research & Development,Laboratory Technician,2705,No,0.25,Low
+RM1346,Research & Development,Manufacturing Director,4788,No,0.301,Low
+RM1381,Sales,Sales Executive,5561,No,0.205,Low
+RM1393,Sales,Sales Executive,5204,No,0.334,Low
+RM1423,Research & Development,Laboratory Technician,2660,No,0.577,Medium
+RM1425,Research & Development,Research Scientist,5098,No,0.184,Low
+RM1451,Human Resources,Human Resources,8837,No,0.412,Medium
+RM1457,Research & Development,Healthcare Representative,5689,No,0.328,Low
+RM1459,Research & Development,Research Scientist,2977,No,0.159,Low
+RM010,Research & Development,Healthcare Representative,5237,No,0.16,Low
+RM022,Sales,Sales Representative,3407,Yes,0.345,Low
+RM039,Research & Development,Research Scientist,3419,No,0.5,Medium
+RM065,Research & Development,Healthcare Representative,10096,No,0.11,Low
+RM067,Research & Development,Manufacturing Director,6499,No,0.239,Low
+RM118,Sales,Sales Executive,9738,No,0.212,Low
+RM119,Research & Development,Laboratory Technician,2835,No,0.409,Medium
+RM136,Research & Development,Manufacturing Director,4941,No,0.141,Low
+RM173,Research & Development,Laboratory Technician,2088,No,0.28,Low
+RM221,Research & Development,Laboratory Technician,5914,No,0.153,Low
+RM270,Research & Development,Laboratory Technician,3210,No,0.153,Low
+RM292,Research & Development,Research Scientist,4485,No,0.283,Low
+RM299,Research & Development,Laboratory Technician,3688,No,0.368,Medium
+RM306,Research & Development,Laboratory Technician,5674,No,0.13,Low
+RM378,Research & Development,Research Scientist,2543,No,0.157,Low
+RM385,Sales,Sales Executive,7596,No,0.24,Low
+RM443,Sales,Sales Executive,9980,No,0.304,Low
+RM512,Research & Development,Manufacturing Director,8847,No,0.224,Low
+RM542,Research & Development,Research Director,11713,No,0.187,Low
+RM570,Sales,Sales Executive,7587,No,0.344,Low
+RM594,Research & Development,Manufacturing Director,5228,No,0.067,Low
+RM600,Human Resources,Human Resources,2143,No,0.23,Low
+RM622,Sales,Sales Executive,6201,No,0.158,Low
+RM634,Human Resources,Human Resources,2342,No,0.4,Medium
+RM665,Research & Development,Healthcare Representative,6586,No,0.16,Low
+RM681,Research & Development,Research Scientist,4678,No,0.19,Low
+RM688,Research & Development,Laboratory Technician,2519,No,0.294,Low
+RM694,Sales,Sales Executive,10325,Yes,0.116,Low
+RM709,Sales,Sales Executive,5079,No,0.19,Low
+RM753,Research & Development,Laboratory Technician,2743,Yes,0.281,Low
+RM762,Research & Development,Laboratory Technician,4834,Yes,0.226,Low
+RM774,Research & Development,Manufacturing Director,8858,No,0.223,Low
+RM818,Research & Development,Manufacturing Director,7779,No,0.238,Low
+RM874,Research & Development,Laboratory Technician,2741,No,0.166,Low
+RM883,Research & Development,Manufacturing Director,10252,No,0.135,Low
+RM901,Research & Development,Research Scientist,3692,No,0.254,Low
+RM928,Research & Development,Manufacturing Director,5410,No,0.283,Low
+RM943,Research & Development,Healthcare Representative,7094,No,0.266,Low
+RM969,Sales,Sales Executive,4639,No,0.226,Low
+RM1012,Sales,Sales Executive,9278,No,0.486,Medium
+RM1019,Research & Development,Laboratory Technician,5810,No,0.229,Low
+RM1020,Sales,Sales Executive,5647,No,0.229,Low
+RM1103,Sales,Sales Representative,2644,No,0.555,Medium
+RM1122,Sales,Sales Executive,6815,No,0.371,Medium
+RM1129,Research & Development,Laboratory Technician,5562,No,0.266,Low
+RM1146,Research & Development,Manufacturing Director,4663,No,0.309,Low
+RM1174,Research & Development,Healthcare Representative,8008,No,0.115,Low
+RM1181,Research & Development,Laboratory Technician,2013,No,0.249,Low
+RM1183,Research & Development,Manufacturing Director,4374,No,0.189,Low
+RM1184,Research & Development,Healthcare Representative,6842,No,0.125,Low
+RM1200,Research & Development,Healthcare Representative,5347,No,0.201,Low
+RM1221,Sales,Sales Representative,4502,No,0.192,Low
+RM1237,Sales,Sales Executive,6134,Yes,0.485,Medium
+RM1279,Research & Development,Healthcare Representative,8321,No,0.222,Low
+RM1316,Research & Development,Research Scientist,6962,No,0.17,Low
+RM1341,Sales,Sales Executive,5673,No,0.264,Low
+RM1348,Human Resources,Human Resources,3886,No,0.253,Low
+RM1356,Sales,Sales Executive,5507,No,0.25,Low
+RM1384,Research & Development,Laboratory Technician,2810,No,0.307,Low
+RM1440,Sales,Sales Executive,7644,No,0.155,Low
+RM1441,Research & Development,Manufacturing Director,5131,No,0.167,Low
+RM1448,Sales,Sales Executive,5406,No,0.171,Low
+RM1454,Sales,Sales Executive,6652,No,0.27,Low
+RM1466,Research & Development,Laboratory Technician,2571,No,0.177,Low
+RM003,Research & Development,Laboratory Technician,2090,Yes,0.671,High
+RM048,Research & Development,Research Scientist,3022,No,0.51,Medium
+RM060,Research & Development,Manufacturing Director,5993,No,0.112,Low
+RM079,Research & Development,Research Director,13664,No,0.184,Low
+RM101,Human Resources,Human Resources,2073,Yes,0.645,Medium
+RM105,Research & Development,Healthcare Representative,5163,No,0.226,Low
+RM116,Sales,Sales Executive,7428,No,0.208,Low
+RM196,Research & Development,Research Scientist,3564,No,0.376,Medium
+RM223,Research & Development,Research Director,12185,No,0.174,Low
+RM227,Sales,Sales Representative,2793,No,0.305,Low
+RM274,Sales,Sales Executive,6502,No,0.091,Low
+RM276,Research & Development,Research Director,13603,No,0.163,Low
+RM286,Research & Development,Research Scientist,2115,No,0.234,Low
+RM295,Research & Development,Research Scientist,2326,No,0.516,Medium
+RM341,Research & Development,Manufacturing Director,6347,No,0.14,Low
+RM354,Research & Development,Research Scientist,5974,No,0.167,Low
+RM365,Research & Development,Laboratory Technician,3452,No,0.16,Low
+RM387,Research & Development,Laboratory Technician,3034,No,0.22,Low
+RM390,Research & Development,Manufacturing Director,4197,No,0.366,Medium
+RM399,Research & Development,Research Scientist,4449,No,0.228,Low
+RM465,Research & Development,Manufacturing Director,7491,No,0.169,Low
+RM468,Sales,Sales Executive,8834,No,0.19,Low
+RM473,Research & Development,Manufacturing Director,6447,No,0.105,Low
+RM487,Sales,Sales Executive,9602,No,0.349,Low
+RM507,Research & Development,Manufacturing Director,9434,No,0.126,Low
+RM523,Research & Development,Research Scientist,4680,No,0.429,Medium
+RM578,Research & Development,Research Scientist,2782,No,0.335,Low
+RM629,Sales,Sales Executive,6334,No,0.269,Low
+RM649,Sales,Sales Representative,2973,No,0.243,Low
+RM653,Sales,Sales Executive,7642,No,0.512,Medium
+RM696,Sales,Sales Executive,10609,Yes,0.281,Low
+RM745,Research & Development,Healthcare Representative,4777,Yes,0.32,Low
+RM768,Research & Development,Healthcare Representative,4107,No,0.267,Low
+RM796,Sales,Sales Executive,6694,No,0.313,Low
+RM833,Research & Development,Healthcare Representative,5731,No,0.126,Low
+RM856,Research & Development,Manufacturing Director,6474,No,0.077,Low
+RM990,Research & Development,Research Scientist,2996,No,0.471,Medium
+RM1002,Research & Development,Laboratory Technician,3629,No,0.331,Low
+RM1023,Research & Development,Laboratory Technician,3500,No,0.328,Low
+RM1090,Research & Development,Research Scientist,4285,No,0.217,Low
+RM1159,Research & Development,Manufacturing Director,5768,No,0.165,Low
+RM1164,Research & Development,Research Scientist,3936,No,0.277,Low
+RM1212,Sales,Sales Executive,9525,No,0.183,Low
+RM1277,Sales,Sales Executive,4189,No,0.21,Low
+RM1281,Human Resources,Human Resources,4071,No,0.227,Low
+RM1292,Research & Development,Manufacturing Director,4213,Yes,0.177,Low
+RM1345,Research & Development,Research Scientist,4284,No,0.209,Low
+RM1433,Research & Development,Research Director,13744,No,0.09,Low
+RM020,Research & Development,Research Scientist,3944,No,0.424,Medium
+RM062,Research & Development,Laboratory Technician,2406,No,0.289,Low
+RM084,Research & Development,Research Scientist,5329,No,0.203,Low
+RM169,Sales,Sales Executive,8686,No,0.315,Low
+RM180,Research & Development,Laboratory Technician,2288,No,0.351,Medium
+RM199,Research & Development,Manufacturing Director,6553,No,0.233,Low
+RM200,Research & Development,Manufacturing Director,6261,No,0.145,Low
+RM205,Research & Development,Healthcare Representative,6673,Yes,0.459,Medium
+RM224,Sales,Sales Executive,10609,No,0.137,Low
+RM262,Sales,Sales Executive,5249,No,0.178,Low
+RM278,Sales,Sales Executive,5605,No,0.195,Low
+RM288,Research & Development,Healthcare Representative,5745,No,0.145,Low
+RM308,Research & Development,Research Director,12061,No,0.16,Low
+RM342,Research & Development,Research Director,11510,No,0.077,Low
+RM417,Research & Development,Laboratory Technician,1702,No,0.641,Medium
+RM472,Research & Development,Healthcare Representative,9824,No,0.081,Low
+RM491,Research & Development,Research Scientist,2619,No,0.448,Medium
+RM519,Sales,Sales Executive,4028,No,0.241,Low
+RM530,Research & Development,Healthcare Representative,7625,No,0.121,Low
+RM543,Research & Development,Manufacturing Director,7861,No,0.257,Low
+RM560,Research & Development,Research Scientist,3057,No,0.426,Medium
+RM579,Research & Development,Manufacturing Director,5980,No,0.343,Low
+RM606,Research & Development,Healthcare Representative,6288,No,0.22,Low
+RM643,Sales,Sales Representative,2899,No,0.337,Low
+RM682,Research & Development,Research Director,13582,No,0.092,Low
+RM704,Sales,Sales Executive,5666,No,0.544,Medium
+RM723,Research & Development,Research Scientist,2684,No,0.288,Low
+RM748,Sales,Sales Executive,6861,No,0.529,Medium
+RM766,Research & Development,Research Scientist,2821,No,0.195,Low
+RM785,Research & Development,Healthcare Representative,8823,No,0.128,Low
+RM808,Sales,Sales Executive,8740,No,0.323,Low
+RM812,Sales,Sales Executive,7351,No,0.423,Medium
+RM827,Human Resources,Human Resources,2844,No,0.195,Low
+RM964,Sales,Sales Executive,6893,No,0.147,Low
+RM983,Research & Development,Research Scientist,2610,No,0.248,Low
+RM1108,Human Resources,Human Resources,6077,No,0.228,Low
+RM1113,Research & Development,Manufacturing Director,4855,Yes,0.105,Low
+RM1120,Sales,Sales Executive,9924,No,0.269,Low
+RM1121,Sales,Sales Executive,4198,No,0.319,Low
+RM1162,Research & Development,Manufacturing Director,7756,No,0.155,Low
+RM1188,Research & Development,Research Scientist,4735,No,0.171,Low
+RM1194,Research & Development,Laboratory Technician,2440,No,0.348,Low
+RM1203,Research & Development,Laboratory Technician,3306,No,0.274,Low
+RM1257,Research & Development,Laboratory Technician,2468,No,0.305,Low
+RM1262,Research & Development,Healthcare Representative,5811,No,0.321,Low
+RM1273,Research & Development,Laboratory Technician,3702,No,0.123,Low
+RM1290,Human Resources,Human Resources,2592,No,0.292,Low
+RM1309,Sales,Sales Representative,5405,No,0.249,Low
+RM1374,Research & Development,Research Scientist,2133,No,0.321,Low
+RM1377,Research & Development,Research Scientist,4771,No,0.118,Low
+RM1392,Sales,Sales Representative,2858,No,0.553,Medium
+RM1401,Human Resources,Human Resources,2991,No,0.403,Medium
+RM1417,Sales,Sales Executive,4440,No,0.084,Low
+RM1419,Research & Development,Manufacturing Director,5321,No,0.244,Low
+RM1431,Research & Development,Research Director,13206,No,0.09,Low
+RM1452,Sales,Sales Executive,5343,No,0.26,Low
+RM034,Sales,Sales Representative,2086,Yes,0.198,Low
+RM138,Sales,Sales Executive,5902,No,0.133,Low
+RM241,Research & Development,Laboratory Technician,2232,No,0.248,Low
+RM305,Research & Development,Healthcare Representative,9613,No,0.119,Low
+RM315,Research & Development,Manager,17068,No,0.243,Low
+RM327,Research & Development,Manager,19272,No,0.134,Low
+RM328,Sales,Sales Executive,5238,Yes,0.362,Medium
+RM401,Research & Development,Manager,19197,No,0.11,Low
+RM450,Research & Development,Laboratory Technician,3755,No,0.189,Low
+RM527,Research & Development,Healthcare Representative,4553,No,0.21,Low
+RM552,Human Resources,Human Resources,6389,No,0.19,Low
+RM655,Human Resources,Human Resources,5204,No,0.133,Low
+RM670,Research & Development,Laboratory Technician,2404,Yes,0.551,Medium
+RM706,Sales,Sales Executive,7880,No,0.298,Low
+RM739,Research & Development,Manufacturing Director,12742,No,0.114,Low
+RM754,Research & Development,Manufacturing Director,10880,No,0.221,Low
+RM814,Research & Development,Healthcare Representative,12169,Yes,0.126,Low
+RM817,Research & Development,Laboratory Technician,6782,No,0.268,Low
+RM938,Research & Development,Manager,17123,No,0.216,Low
+RM941,Research & Development,Research Scientist,3904,Yes,0.266,Low
+RM950,Research & Development,Manufacturing Director,4534,No,0.243,Low
+RM987,Sales,Sales Executive,6120,No,0.354,Medium
+RM993,Research & Development,Healthcare Representative,10920,No,0.119,Low
+RM1033,Research & Development,Laboratory Technician,3646,Yes,0.56,Medium
+RM1080,Research & Development,Manufacturing Director,8376,No,0.161,Low
+RM1125,Sales,Sales Executive,8237,No,0.126,Low
+RM1149,Research & Development,Manufacturing Director,5377,No,0.159,Low
+RM1156,Research & Development,Laboratory Technician,3069,No,0.115,Low
+RM1160,Research & Development,Manufacturing Director,5042,No,0.252,Low
+RM1176,Research & Development,Manufacturing Director,5295,No,0.177,Low
+RM1241,Research & Development,Laboratory Technician,6472,No,0.155,Low
+RM1285,Research & Development,Research Director,13464,No,0.177,Low
+RM1293,Sales,Sales Executive,4127,No,0.277,Low
+RM1336,Research & Development,Research Scientist,3902,No,0.203,Low
+RM1367,Sales,Sales Executive,5736,No,0.294,Low
+RM1373,Research & Development,Manufacturing Director,5151,No,0.207,Low
+RM1404,Sales,Sales Executive,13341,No,0.273,Low
+RM1430,Research & Development,Research Scientist,4108,No,0.186,Low
+RM1438,Research & Development,Manager,19431,No,0.114,Low
+RM1463,Sales,Sales Executive,12031,No,0.185,Low
+RM1467,Research & Development,Healthcare Representative,9991,No,0.154,Low
+RM091,Research & Development,Healthcare Representative,13503,No,0.091,Low
+RM151,Research & Development,Research Scientist,5605,No,0.174,Low
+RM159,Sales,Sales Executive,10855,No,0.209,Low
+RM187,Research & Development,Manager,19033,No,0.069,Low
+RM204,Research & Development,Laboratory Technician,2741,No,0.357,Medium
+RM244,Research & Development,Research Scientist,3319,No,0.194,Low
+RM336,Sales,Sales Executive,7457,No,0.31,Low
+RM369,Sales,Sales Executive,6380,Yes,0.256,Low
+RM388,Sales,Sales Executive,5715,No,0.125,Low
+RM392,Research & Development,Laboratory Technician,3448,No,0.236,Low
+RM418,Sales,Manager,18041,No,0.123,Low
+RM449,Research & Development,Manufacturing Director,13237,No,0.143,Low
+RM459,Sales,Sales Executive,10932,No,0.29,Low
+RM534,Sales,Sales Executive,10475,No,0.226,Low
+RM554,Research & Development,Research Scientist,2342,No,0.526,Medium
+RM583,Research & Development,Healthcare Representative,4244,No,0.118,Low
+RM602,Research & Development,Laboratory Technician,5094,No,0.435,Medium
+RM685,Sales,Sales Executive,9705,No,0.401,Medium
+RM692,Research & Development,Research Scientist,3617,No,0.546,Medium
+RM707,Sales,Sales Executive,13194,Yes,0.473,Medium
+RM769,Sales,Sales Executive,8396,No,0.242,Low
+RM786,Research & Development,Healthcare Representative,10322,No,0.2,Low
+RM815,Research & Development,Research Director,19626,No,0.172,Low
+RM838,Research & Development,Research Director,13499,No,0.13,Low
+RM846,Research & Development,Research Scientist,4422,No,0.403,Medium
+RM867,Sales,Sales Executive,4327,No,0.323,Low
+RM885,Sales,Sales Executive,6852,No,0.313,Low
+RM947,Sales,Sales Executive,9094,Yes,0.537,Medium
+RM958,Research & Development,Research Scientist,3544,No,0.248,Low
+RM960,Research & Development,Research Scientist,4661,No,0.15,Low
+RM968,Research & Development,Laboratory Technician,2387,No,0.172,Low
+RM979,Research & Development,Healthcare Representative,6377,No,0.153,Low
+RM1030,Research & Development,Laboratory Technician,3975,No,0.119,Low
+RM1041,Research & Development,Research Director,13757,No,0.081,Low
+RM1046,Research & Development,Research Scientist,2345,No,0.189,Low
+RM1084,Research & Development,Laboratory Technician,2018,Yes,0.297,Low
+RM1095,Sales,Sales Executive,5473,No,0.302,Low
+RM1097,Human Resources,Manager,16437,No,0.34,Low
+RM1099,Research & Development,Healthcare Representative,4069,No,0.298,Low
+RM1133,Sales,Sales Executive,4639,No,0.204,Low
+RM1157,Research & Development,Manufacturing Director,10435,No,0.207,Low
+RM1165,Research & Development,Manufacturing Director,7945,No,0.3,Low
+RM1172,Research & Development,Laboratory Technician,2166,Yes,0.675,High
+RM1230,Research & Development,Manufacturing Director,6516,No,0.247,Low
+RM1243,Sales,Manager,19833,No,0.206,Low
+RM1287,Research & Development,Laboratory Technician,3377,No,0.166,Low
+RM1300,Research & Development,Healthcare Representative,6513,No,0.072,Low
+RM1305,Research & Development,Healthcare Representative,4448,No,0.127,Low
+RM1349,Research & Development,Manager,16823,No,0.224,Low
+RM1410,Research & Development,Laboratory Technician,6323,No,0.197,Low
+RM1411,Sales,Sales Executive,5677,No,0.088,Low
+RM1428,Research & Development,Laboratory Technician,2406,No,0.406,Medium
+RM1456,Research & Development,Research Scientist,2809,No,0.27,Low
+RM1458,Research & Development,Research Scientist,2001,No,0.117,Low
+RM001,Sales,Sales Executive,5993,Yes,0.429,Medium
+RM046,Research & Development,Research Director,19545,Yes,0.129,Low
+RM134,Sales,Sales Executive,8189,No,0.191,Low
+RM148,Research & Development,Manager,17181,No,0.147,Low
+RM149,Research & Development,Laboratory Technician,2238,No,0.238,Low
+RM167,Research & Development,Research Scientist,2451,No,0.266,Low
+RM183,Sales,Sales Representative,3140,Yes,0.525,Medium
+RM216,Sales,Manager,13591,No,0.345,Low
+RM243,Research & Development,Research Scientist,3072,No,0.21,Low
+RM301,Sales,Manager,16015,No,0.115,Low
+RM347,Research & Development,Manufacturing Director,6032,No,0.238,Low
+RM367,Sales,Sales Executive,9355,Yes,0.263,Low
+RM447,Sales,Sales Executive,6230,No,0.193,Low
+RM460,Research & Development,Healthcare Representative,6811,No,0.359,Medium
+RM467,Sales,Manager,16595,No,0.178,Low
+RM536,Human Resources,Manager,19141,No,0.1,Low
+RM539,Human Resources,Manager,19189,No,0.081,Low
+RM668,Research & Development,Laboratory Technician,2778,Yes,0.291,Low
+RM687,Research & Development,Laboratory Technician,4721,No,0.337,Low
+RM717,Research & Development,Research Director,19419,No,0.145,Low
+RM738,Research & Development,Manufacturing Director,5003,No,0.151,Low
+RM747,Research & Development,Research Director,19973,No,0.074,Low
+RM784,Research & Development,Research Scientist,3376,No,0.23,Low
+RM831,Research & Development,Laboratory Technician,4766,No,0.431,Medium
+RM865,Research & Development,Research Scientist,2107,Yes,0.365,Medium
+RM952,Sales,Sales Executive,6151,No,0.293,Low
+RM961,Sales,Sales Executive,4103,No,0.141,Low
+RM989,Research & Development,Research Scientist,5467,No,0.325,Low
+RM1029,Research & Development,Research Scientist,2127,No,0.554,Medium
+RM1197,Sales,Sales Executive,7082,No,0.518,Medium
+RM1219,Sales,Sales Executive,9241,No,0.292,Low
+RM1229,Human Resources,Human Resources,6430,No,0.141,Low
+RM1267,Research & Development,Laboratory Technician,2289,No,0.214,Low
+RM1295,Research & Development,Healthcare Representative,6870,No,0.234,Low
+RM1296,Sales,Sales Executive,10447,No,0.222,Low
+RM1357,Sales,Sales Executive,4393,No,0.187,Low
+RM1421,Research & Development,Research Scientist,2782,No,0.19,Low
+RM1446,Research & Development,Manufacturing Director,13570,No,0.171,Low
+RM1449,Sales,Sales Executive,8938,No,0.083,Low
+RM198,Research & Development,Manufacturing Director,5265,No,0.131,Low
+RM232,Research & Development,Manager,19232,No,0.267,Low
+RM282,Sales,Sales Executive,4907,No,0.21,Low
+RM296,Sales,Sales Executive,13525,No,0.249,Low
+RM349,Research & Development,Research Director,15992,No,0.305,Low
+RM351,Human Resources,Human Resources,2696,No,0.521,Medium
+RM357,Research & Development,Healthcare Representative,6781,No,0.326,Low
+RM389,Research & Development,Laboratory Technician,2576,No,0.187,Low
+RM410,Research & Development,Research Scientist,4556,No,0.182,Low
+RM414,Research & Development,Healthcare Representative,4523,No,0.162,Low
+RM442,Research & Development,Laboratory Technician,2093,No,0.322,Low
+RM452,Research & Development,Manufacturing Director,7406,No,0.28,Low
+RM489,Research & Development,Healthcare Representative,4089,No,0.09,Low
+RM548,Research & Development,Research Scientist,2759,Yes,0.502,Medium
+RM585,Research & Development,Manager,18430,No,0.174,Low
+RM598,Research & Development,Manufacturing Director,6062,No,0.164,Low
+RM605,Research & Development,Manufacturing Director,4434,No,0.126,Low
+RM633,Research & Development,Research Scientist,2515,No,0.537,Medium
+RM644,Research & Development,Laboratory Technician,5231,No,0.108,Low
+RM673,Sales,Sales Executive,6244,No,0.38,Medium
+RM742,Sales,Manager,18303,No,0.208,Low
+RM800,Research & Development,Manager,17665,No,0.151,Low
+RM825,Research & Development,Laboratory Technician,4272,No,0.322,Low
+RM839,Sales,Sales Executive,13758,Yes,0.418,Medium
+RM840,Sales,Sales Executive,5155,No,0.34,Low
+RM879,Human Resources,Human Resources,6272,No,0.169,Low
+RM888,Research & Development,Research Director,13191,No,0.403,Medium
+RM926,Research & Development,Research Scientist,2372,No,0.5,Medium
+RM955,Research & Development,Manager,17861,No,0.122,Low
+RM1000,Human Resources,Manager,16799,No,0.08,Low
+RM1051,Research & Development,Laboratory Technician,3673,No,0.189,Low
+RM1089,Research & Development,Laboratory Technician,4841,No,0.219,Low
+RM1094,Research & Development,Healthcare Representative,10124,No,0.201,Low
+RM1130,Research & Development,Manager,19613,No,0.203,Low
+RM1264,Research & Development,Laboratory Technician,2766,No,0.23,Low
+RM1288,Research & Development,Healthcare Representative,5538,No,0.262,Low
+RM1321,Research & Development,Research Scientist,2936,No,0.144,Low
+RM1326,Research & Development,Laboratory Technician,3968,No,0.338,Low
+RM1358,Research & Development,Research Director,13348,No,0.154,Low
+RM1379,Sales,Sales Executive,5087,No,0.345,Low
+RM1405,Research & Development,Research Scientist,4332,No,0.189,Low
+RM1420,Research & Development,Research Scientist,5410,No,0.242,Low
+RM1444,Research & Development,Manager,18880,No,0.181,Low
+RM036,Research & Development,Research Scientist,2645,No,0.144,Low
+RM120,Sales,Manager,16959,No,0.204,Low
+RM131,Research & Development,Research Scientist,4739,No,0.319,Low
+RM194,Research & Development,Research Scientist,2089,No,0.172,Low
+RM236,Sales,Manager,16064,No,0.154,Low
+RM316,Research & Development,Laboratory Technician,2455,No,0.246,Low
+RM331,Research & Development,Laboratory Technician,5257,No,0.162,Low
+RM334,Research & Development,Healthcare Representative,9985,No,0.249,Low
+RM391,Research & Development,Research Director,14336,No,0.172,Low
+RM396,Research & Development,Laboratory Technician,2258,No,0.293,Low
+RM397,Research & Development,Healthcare Representative,4522,No,0.223,Low
+RM490,Research & Development,Research Director,16627,No,0.172,Low
+RM492,Research & Development,Laboratory Technician,5679,No,0.264,Low
+RM549,Sales,Sales Executive,6804,No,0.246,Low
+RM610,Research & Development,Research Director,17159,No,0.173,Low
+RM651,Research & Development,Healthcare Representative,5562,No,0.113,Low
+RM662,Research & Development,Manufacturing Director,4765,No,0.246,Low
+RM776,Sales,Sales Executive,10798,No,0.231,Low
+RM813,Research & Development,Manufacturing Director,10820,No,0.222,Low
+RM850,Sales,Sales Executive,5346,Yes,0.464,Medium
+RM899,Research & Development,Research Director,19740,No,0.114,Low
+RM927,Sales,Sales Executive,10231,No,0.282,Low
+RM996,Research & Development,Research Scientist,4081,No,0.361,Medium
+RM1134,Research & Development,Laboratory Technician,4876,No,0.192,Low
+RM1186,Research & Development,Research Director,17603,No,0.125,Low
+RM1217,Sales,Sales Executive,7847,No,0.166,Low
+RM1263,Research & Development,Research Scientist,2437,Yes,0.54,Medium
+RM1270,Human Resources,Human Resources,3539,No,0.153,Low
+RM1294,Research & Development,Research Scientist,2438,No,0.434,Medium
+RM1317,Sales,Sales Executive,5675,No,0.145,Low
+RM1331,Research & Development,Manager,19392,No,0.269,Low
+RM1400,Research & Development,Healthcare Representative,7510,No,0.124,Low
+RM032,Research & Development,Healthcare Representative,6465,No,0.205,Low
+RM053,Sales,Sales Executive,5454,No,0.294,Low
+RM100,Research & Development,Laboratory Technician,2042,No,0.26,Low
+RM287,Research & Development,Laboratory Technician,3161,Yes,0.369,Medium
+RM494,Human Resources,Human Resources,5985,No,0.301,Low
+RM498,Research & Development,Manager,19513,No,0.194,Low
+RM544,Research & Development,Laboratory Technician,3708,No,0.408,Medium
+RM618,Research & Development,Healthcare Representative,5933,No,0.194,Low
+RM632,Research & Development,Laboratory Technician,2818,No,0.453,Medium
+RM659,Research & Development,Research Scientist,2559,No,0.558,Medium
+RM751,Sales,Sales Executive,13320,No,0.16,Low
+RM790,Human Resources,Human Resources,10482,Yes,0.204,Low
+RM858,Research & Development,Research Scientist,2936,Yes,0.402,Medium
+RM863,Research & Development,Research Scientist,2290,No,0.505,Medium
+RM876,Research & Development,Research Scientist,4541,No,0.208,Low
+RM892,Research & Development,Research Scientist,2011,No,0.208,Low
+RM908,Sales,Manager,18213,No,0.166,Low
+RM923,Research & Development,Manager,19190,No,0.157,Low
+RM929,Research & Development,Healthcare Representative,7978,Yes,0.151,Low
+RM954,Research & Development,Laboratory Technician,2362,Yes,0.215,Low
+RM1043,Research & Development,Laboratory Technician,3162,No,0.301,Low
+RM1047,Research & Development,Research Scientist,3420,No,0.326,Low
+RM1052,Sales,Sales Executive,4768,No,0.395,Medium
+RM1063,Research & Development,Manufacturing Director,10209,No,0.324,Low
+RM1079,Research & Development,Research Director,16328,No,0.178,Low
+RM1141,Research & Development,Research Director,19049,No,0.083,Low
+RM1166,Human Resources,Human Resources,5743,No,0.351,Medium
+RM1201,Human Resources,Human Resources,3195,No,0.378,Medium
+RM1215,Research & Development,Healthcare Representative,7879,No,0.126,Low
+RM1280,Research & Development,Research Scientist,2342,Yes,0.447,Medium
+RM1353,Research & Development,Healthcare Representative,5033,No,0.177,Low
+RM1436,Research & Development,Research Scientist,2436,No,0.607,Medium
+RM068,Research & Development,Research Scientist,9724,No,0.154,Low
+RM154,Research & Development,Laboratory Technician,2348,No,0.272,Low
+RM175,Sales,Sales Executive,5006,No,0.277,Low
+RM195,Research & Development,Manager,16792,No,0.275,Low
+RM219,Sales,Sales Executive,8865,No,0.237,Low
+RM245,Research & Development,Manager,19202,No,0.129,Low
+RM269,Research & Development,Healthcare Representative,13496,No,0.198,Low
+RM312,Research & Development,Laboratory Technician,5210,No,0.169,Low
+RM335,Research & Development,Research Scientist,3697,No,0.161,Low
+RM453,Sales,Sales Executive,4805,No,0.136,Low
+RM505,Sales,Sales Executive,4286,Yes,0.267,Low
+RM565,Sales,Sales Representative,6632,No,0.364,Medium
+RM604,Research & Development,Research Scientist,2274,No,0.567,Medium
+RM626,Sales,Sales Executive,10761,No,0.287,Low
+RM697,Research & Development,Laboratory Technician,4447,No,0.179,Low
+RM714,Research & Development,Laboratory Technician,2270,No,0.142,Low
+RM719,Research & Development,Laboratory Technician,3633,No,0.236,Low
+RM756,Sales,Manager,17650,No,0.15,Low
+RM760,Human Resources,Human Resources,2177,No,0.424,Medium
+RM806,Sales,Sales Executive,5593,No,0.131,Low
+RM855,Research & Development,Research Scientist,4477,No,0.37,Medium
+RM914,Sales,Manager,18824,Yes,0.212,Low
+RM937,Research & Development,Manager,18061,No,0.163,Low
+RM1035,Research & Development,Healthcare Representative,10851,No,0.19,Low
+RM1038,Research & Development,Manufacturing Director,9380,No,0.316,Low
+RM1093,Research & Development,Research Scientist,2132,No,0.184,Low
+RM1100,Research & Development,Healthcare Representative,7441,No,0.22,Low
+RM1143,Research & Development,Laboratory Technician,5769,No,0.33,Low
+RM1144,Sales,Sales Executive,4385,No,0.348,Low
+RM1161,Research & Development,Manufacturing Director,5770,No,0.118,Low
+RM1222,Research & Development,Healthcare Representative,10748,No,0.178,Low
+RM1226,Research & Development,Research Director,16704,No,0.199,Low
+RM1244,Human Resources,Human Resources,9756,No,0.185,Low
+RM1315,Sales,Sales Executive,5154,No,0.198,Low
+RM1347,Research & Development,Manufacturing Director,5906,No,0.135,Low
+RM1363,Research & Development,Healthcare Representative,5399,No,0.207,Low
+RM1455,Sales,Sales Executive,4850,No,0.326,Low
+RM049,Sales,Sales Executive,5772,No,0.412,Medium
+RM080,Human Resources,Human Resources,5021,No,0.299,Low
+RM090,Sales,Sales Executive,9619,Yes,0.229,Low
+RM094,Research & Development,Healthcare Representative,10673,No,0.2,Low
+RM179,Sales,Sales Executive,10453,No,0.308,Low
+RM264,Sales,Manager,16872,No,0.262,Low
+RM366,Research & Development,Manufacturing Director,5258,No,0.187,Low
+RM413,Research & Development,Manufacturing Director,4810,No,0.121,Low
+RM430,Research & Development,Research Director,17861,No,0.289,Low
+RM434,Sales,Sales Executive,9071,No,0.231,Low
+RM466,Research & Development,Healthcare Representative,10527,No,0.281,Low
+RM724,Research & Development,Manufacturing Director,10845,No,0.115,Low
+RM771,Research & Development,Research Director,19627,No,0.129,Low
+RM779,Research & Development,Research Scientist,4615,No,0.142,Low
+RM811,Sales,Manager,17465,No,0.203,Low
+RM862,Sales,Manager,17048,No,0.245,Low
+RM870,Research & Development,Research Director,19081,No,0.105,Low
+RM878,Research & Development,Manufacturing Director,7379,No,0.157,Low
+RM917,Sales,Manager,18789,No,0.104,Low
+RM944,Human Resources,Human Resources,3423,No,0.289,Low
+RM1032,Sales,Sales Executive,10096,Yes,0.252,Low
+RM1081,Sales,Manager,16606,No,0.114,Low
+RM1136,Sales,Manager,17567,No,0.231,Low
+RM1232,Research & Development,Healthcare Representative,5562,No,0.134,Low
+RM1236,Sales,Sales Executive,10368,No,0.248,Low
+RM1278,Research & Development,Research Director,19328,No,0.148,Low
+RM1286,Sales,Sales Executive,7991,No,0.523,Medium
+RM1299,Research & Development,Healthcare Representative,8926,Yes,0.131,Low
+RM1323,Research & Development,Manufacturing Director,8578,No,0.089,Low
+RM1328,Sales,Sales Executive,13225,No,0.171,Low
+RM1334,Sales,Sales Executive,7314,Yes,0.152,Low
+RM272,Research & Development,Manager,11849,Yes,0.242,Low
+RM330,Research & Development,Research Director,18300,No,0.101,Low
+RM348,Sales,Sales Representative,2976,No,0.482,Medium
+RM429,Research & Development,Manufacturing Director,5070,No,0.206,Low
+RM533,Sales,Sales Executive,4960,No,0.311,Low
+RM545,Sales,Sales Executive,13770,No,0.321,Low
+RM567,Sales,Sales Executive,6397,Yes,0.506,Medium
+RM593,Research & Development,Manager,16752,No,0.139,Low
+RM652,Sales,Sales Executive,4537,No,0.315,Low
+RM666,Sales,Sales Representative,3294,No,0.505,Medium
+RM708,Research & Development,Manufacturing Director,5067,No,0.224,Low
+RM720,Sales,Sales Executive,4163,No,0.359,Medium
+RM1021,Research & Development,Research Scientist,3420,No,0.187,Low
+RM1025,Research & Development,Research Director,17169,No,0.136,Low
+RM1068,Sales,Sales Executive,4591,No,0.264,Low
+RM1155,Human Resources,Manager,19658,No,0.139,Low
+RM1195,Sales,Manager,15972,No,0.19,Low
+RM1224,Sales,Sales Executive,12936,Yes,0.261,Low
+RM1235,Sales,Sales Executive,4978,No,0.309,Low
+RM1304,Research & Development,Manufacturing Director,10333,No,0.175,Low
+RM1322,Research & Development,Laboratory Technician,2105,No,0.354,Medium
+RM1371,Research & Development,Research Scientist,5467,No,0.135,Low
+RM1415,Research & Development,Healthcare Representative,8633,No,0.297,Low
+RM1422,Research & Development,Research Director,11957,No,0.132,Low
+RM051,Research & Development,Laboratory Technician,5381,Yes,0.417,Medium
+RM353,Sales,Manager,12504,No,0.315,Low
+RM445,Sales,Sales Executive,4051,No,0.243,Low
+RM493,Research & Development,Manager,15402,No,0.172,Low
+RM521,Sales,Sales Executive,8120,No,0.246,Low
+RM679,Research & Development,Research Scientist,2259,No,0.339,Low
+RM736,Research & Development,Healthcare Representative,4240,No,0.245,Low
+RM737,Research & Development,Healthcare Representative,10999,No,0.16,Low
+RM805,Research & Development,Manager,16885,No,0.126,Low
+RM902,Research & Development,Laboratory Technician,2559,No,0.47,Medium
+RM905,Research & Development,Research Director,18265,No,0.179,Low
+RM970,Research & Development,Manufacturing Director,7898,No,0.158,Low
+RM1039,Sales,Sales Executive,5486,No,0.304,Low
+RM1104,Sales,Sales Executive,6439,No,0.161,Low
+RM1115,Research & Development,Research Scientist,2367,No,0.405,Medium
+RM1167,Research & Development,Manager,15202,No,0.115,Low
+RM1205,Sales,Sales Representative,2655,Yes,0.347,Low
+RM1332,Research & Development,Research Director,19665,No,0.274,Low
+RM1352,Research & Development,Manager,17174,No,0.145,Low
+RM002,Research & Development,Research Scientist,5130,No,0.162,Low
+RM130,Research & Development,Manufacturing Director,6567,No,0.154,Low
+RM202,Research & Development,Manufacturing Director,6804,No,0.237,Low
+RM291,Research & Development,Research Director,18665,No,0.329,Low
+RM317,Research & Development,Healthcare Representative,13964,No,0.356,Medium
+RM376,Research & Development,Healthcare Representative,10965,No,0.227,Low
+RM474,Research & Development,Research Director,19502,No,0.159,Low
+RM608,Sales,Sales Executive,7654,Yes,0.163,Low
+RM640,Research & Development,Research Scientist,3580,No,0.177,Low
+RM678,Research & Development,Laboratory Technician,7403,No,0.26,Low
+RM822,Sales,Sales Executive,13120,No,0.222,Low
+RM900,Research & Development,Manager,18711,No,0.154,Low
+RM1007,Research & Development,Laboratory Technician,4284,Yes,0.323,Low
+RM1045,Research & Development,Healthcare Representative,6651,No,0.164,Low
+RM1055,Research & Development,Healthcare Representative,10466,No,0.122,Low
+RM1072,Research & Development,Laboratory Technician,4789,No,0.223,Low
+RM1148,Research & Development,Laboratory Technician,3211,No,0.17,Low
+RM1177,Research & Development,Research Director,16413,No,0.106,Low
+RM1182,Research & Development,Healthcare Representative,13966,No,0.047,Low
+RM1193,Research & Development,Laboratory Technician,2587,No,0.483,Medium
+RM1196,Research & Development,Manager,15379,No,0.117,Low
+RM1255,Sales,Sales Executive,4507,No,0.276,Low
+RM1378,Research & Development,Research Director,19161,No,0.116,Low
+RM1469,Sales,Sales Executive,5390,No,0.281,Low
+RM037,Sales,Sales Representative,2683,Yes,0.63,Medium
+RM063,Research & Development,Research Director,18740,No,0.25,Low
+RM107,Research & Development,Research Director,18172,No,0.233,Low
+RM132,Sales,Sales Executive,9208,No,0.344,Low
+RM166,Research & Development,Manager,19926,No,0.126,Low
+RM184,Research & Development,Laboratory Technician,3690,No,0.215,Low
+RM234,Sales,Manager,19517,No,0.12,Low
+RM280,Research & Development,Research Director,19144,No,0.127,Low
+RM368,Research & Development,Healthcare Representative,10496,No,0.221,Low
+RM426,Research & Development,Manager,17046,No,0.18,Low
+RM478,Human Resources,Manager,18200,No,0.215,Low
+RM524,Research & Development,Laboratory Technician,3221,No,0.332,Low
+RM529,Sales,Sales Executive,6796,Yes,0.275,Low
+RM540,Sales,Sales Representative,3875,No,0.242,Low
+RM589,Research & Development,Research Director,17639,No,0.123,Low
+RM654,Research & Development,Manager,17924,No,0.207,Low
+RM715,Research & Development,Research Director,17399,No,0.094,Low
+RM722,Research & Development,Manufacturing Director,13973,No,0.118,Low
+RM743,Research & Development,Laboratory Technician,2380,No,0.501,Medium
+RM752,Sales,Sales Executive,6347,No,0.17,Low
+RM767,Research & Development,Research Director,19237,No,0.231,Low
+RM802,Sales,Sales Executive,4728,Yes,0.534,Medium
+RM868,Research & Development,Manager,17856,No,0.09,Low
+RM946,Research & Development,Research Director,16880,No,0.318,Low
+RM1087,Research & Development,Research Director,14411,No,0.325,Low
+RM1127,Sales,Manager,19331,No,0.215,Low
+RM1139,Research & Development,Healthcare Representative,11245,No,0.165,Low
+RM1178,Research & Development,Research Director,13269,No,0.118,Low
+RM1453,Sales,Sales Executive,6728,Yes,0.179,Low
+RM1462,Sales,Sales Executive,10854,Yes,0.374,Medium
+RM088,Research & Development,Laboratory Technician,2075,No,0.219,Low
+RM092,Sales,Sales Executive,5441,No,0.608,Medium
+RM111,Research & Development,Healthcare Representative,7484,No,0.276,Low
+RM124,Research & Development,Research Director,19537,No,0.196,Low
+RM137,Research & Development,Manufacturing Director,10650,Yes,0.217,Low
+RM157,Research & Development,Manufacturing Director,6132,No,0.223,Low
+RM190,Research & Development,Healthcare Representative,13734,No,0.104,Low
+RM214,Research & Development,Research Director,12490,No,0.216,Low
+RM300,Research & Development,Manufacturing Director,5482,No,0.173,Low
+RM377,Sales,Sales Executive,4936,No,0.194,Low
+RM617,Sales,Manager,16307,No,0.144,Low
+RM780,Research & Development,Research Scientist,2461,Yes,0.408,Medium
+RM919,Sales,Manager,19847,No,0.224,Low
+RM931,Research & Development,Laboratory Technician,2838,No,0.288,Low
+RM963,Human Resources,Manager,14026,No,0.199,Low
+RM972,Research & Development,Manufacturing Director,13142,No,0.256,Low
+RM988,Sales,Sales Executive,10596,No,0.311,Low
+RM1276,Research & Development,Manager,13116,No,0.214,Low
+RM191,Research & Development,Manager,19999,No,0.25,Low
+RM231,Research & Development,Laboratory Technician,3212,No,0.321,Low
+RM238,Sales,Manager,19068,No,0.409,Medium
+RM318,Research & Development,Research Scientist,4941,Yes,0.194,Low
+RM409,Research & Development,Manager,16555,No,0.141,Low
+RM469,Research & Development,Research Scientist,5577,No,0.148,Low
+RM562,Sales,Manager,16856,No,0.247,Low
+RM571,Research & Development,Research Scientist,4258,No,0.177,Low
+RM588,Research & Development,Laboratory Technician,3149,No,0.131,Low
+RM628,Research & Development,Manufacturing Director,13826,No,0.188,Low
+RM700,Research & Development,Manager,17099,No,0.102,Low
+RM750,Sales,Manager,19845,Yes,0.138,Low
+RM807,Research & Development,Healthcare Representative,10445,No,0.175,Low
+RM948,Sales,Sales Executive,8446,Yes,0.539,Medium
+RM995,Research & Development,Manufacturing Director,13247,No,0.175,Low
+RM1001,Research & Development,Laboratory Technician,2950,No,0.349,Low
+RM1435,Sales,Sales Representative,3482,No,0.34,Low
+RM019,Sales,Manager,15427,No,0.198,Low
+RM153,Sales,Sales Representative,2306,No,0.435,Medium
+RM185,Research & Development,Manufacturing Director,4450,No,0.137,Low
+RM281,Research & Development,Research Director,17584,No,0.151,Low
+RM503,Sales,Sales Executive,8381,No,0.275,Low
+RM535,Research & Development,Research Director,14814,No,0.106,Low
+RM557,Research & Development,Laboratory Technician,2450,No,0.232,Low
+RM625,Sales,Sales Executive,10934,No,0.292,Low
+RM647,Sales,Sales Executive,11836,No,0.229,Low
+RM650,Research & Development,Research Director,14275,No,0.135,Low
+RM702,Sales,Manager,14852,No,0.163,Low
+RM761,Sales,Sales Executive,7525,No,0.259,Low
+RM859,Research & Development,Manager,18606,No,0.081,Low
+RM1044,Research & Development,Research Director,16598,No,0.141,Low
+RM1112,Research & Development,Manufacturing Director,10169,Yes,0.126,Low
+RM1204,Research & Development,Healthcare Representative,7005,No,0.204,Low
+RM1269,Research & Development,Manufacturing Director,12965,No,0.192,Low
+RM1397,Sales,Sales Executive,10448,Yes,0.56,Medium
+RM096,Research & Development,Research Director,13549,No,0.182,Low
+RM113,Human Resources,Manager,17328,No,0.24,Low
+RM220,Sales,Sales Executive,5940,No,0.183,Low
+RM333,Research & Development,Research Scientist,4869,No,0.193,Low
+RM393,Research & Development,Research Director,19406,No,0.102,Low
+RM432,Research & Development,Laboratory Technician,3780,No,0.259,Low
+RM511,Human Resources,Human Resources,10725,No,0.236,Low
+RM576,Research & Development,Manufacturing Director,5485,No,0.292,Low
+RM729,Research & Development,Manufacturing Director,10739,No,0.213,Low
+RM772,Sales,Sales Executive,10686,No,0.242,Low
+RM891,Research & Development,Manufacturing Director,10502,No,0.181,Low
+RM895,Research & Development,Research Director,17779,No,0.11,Low
+RM1009,Research & Development,Research Director,17328,No,0.135,Low
+RM1077,Research & Development,Manager,16032,No,0.106,Low
+RM1185,Research & Development,Manager,17426,No,0.173,Low
+RM1306,Research & Development,Research Scientist,6854,No,0.191,Low
+RM1398,Research & Development,Research Scientist,2897,No,0.179,Low
+RM1407,Research & Development,Manufacturing Director,4440,No,0.305,Low
+RM066,Research & Development,Manager,14756,No,0.173,Low
+RM083,Sales,Sales Executive,10239,No,0.241,Low
+RM188,Research & Development,Research Director,18722,No,0.232,Low
+RM271,Research & Development,Manager,19045,No,0.34,Low
+RM284,Research & Development,Laboratory Technician,5415,No,0.177,Low
+RM380,Research & Development,Manager,16659,No,0.157,Low
+RM446,Sales,Manager,16835,No,0.256,Low
+RM569,Research & Development,Manager,19859,Yes,0.118,Low
+RM609,Sales,Sales Executive,5160,Yes,0.229,Low
+RM746,Research & Development,Healthcare Representative,6385,No,0.347,Low
+RM775,Research & Development,Manager,16756,No,0.216,Low
+RM788,Research & Development,Manufacturing Director,10976,No,0.131,Low
+RM915,Research & Development,Healthcare Representative,13577,No,0.255,Low
+RM956,Research & Development,Manager,19187,No,0.141,Low
+RM976,Sales,Sales Executive,13695,Yes,0.425,Medium
+RM1011,Research & Development,Research Director,14732,No,0.143,Low
+RM1066,Research & Development,Healthcare Representative,4035,No,0.314,Low
+RM1117,Sales,Manager,19586,No,0.312,Low
+RM1208,Research & Development,Research Scientist,3537,No,0.328,Low
+RM1265,Research & Development,Research Director,19038,No,0.149,Low
+RM1337,Research & Development,Research Scientist,2662,No,0.252,Low
+RM1402,Human Resources,Manager,19636,No,0.24,Low
+RM086,Research & Development,Manufacturing Director,7260,No,0.206,Low
+RM123,Research & Development,Research Scientist,4963,Yes,0.293,Low
+RM176,Research & Development,Research Scientist,4257,No,0.26,Low
+RM402,Sales,Sales Executive,13212,No,0.323,Low
+RM553,Research & Development,Healthcare Representative,11103,No,0.196,Low
+RM773,Research & Development,Research Scientist,2942,No,0.204,Low
+RM852,Research & Development,Manager,19943,No,0.176,Low
+RM957,Human Resources,Manager,19717,No,0.214,Low
+RM977,Research & Development,Manufacturing Director,13402,No,0.272,Low
+RM1024,Research & Development,Research Scientist,2066,No,0.382,Medium
+RM1355,Research & Development,Laboratory Technician,2587,Yes,0.313,Low
+RM1372,Sales,Sales Executive,5380,No,0.262,Low
+RM1442,Research & Development,Healthcare Representative,6306,No,0.164,Low
+RM1445,Research & Development,Laboratory Technician,2339,Yes,0.294,Low
+RM164,Research & Development,Healthcare Representative,9439,No,0.222,Low
+RM425,Sales,Manager,14118,No,0.274,Low
+RM1054,Research & Development,Research Scientist,4900,No,0.173,Low
+RM099,Sales,Sales Executive,13872,No,0.213,Low
+RM127,Research & Development,Healthcare Representative,10312,Yes,0.295,Low
+RM158,Research & Development,Research Scientist,3346,No,0.302,Low
+RM309,Research & Development,Healthcare Representative,5660,No,0.272,Low
+RM596,Research & Development,Research Director,19246,Yes,0.269,Low
+RM661,Research & Development,Laboratory Technician,2380,Yes,0.5,Medium
+RM675,Research & Development,Healthcare Representative,10552,No,0.227,Low
+RM701,Research & Development,Research Scientist,2479,Yes,0.392,Medium
+RM939,Research & Development,Research Scientist,2372,No,0.322,Low
+RM967,Research & Development,Manufacturing Director,10008,Yes,0.254,Low
+RM1010,Research & Development,Research Director,19701,No,0.123,Low
+RM1302,Sales,Manager,16291,No,0.216,Low
+RM1311,Research & Development,Research Director,15787,No,0.255,Low
+RM1375,Sales,Manager,17875,No,0.262,Low
+RM064,Sales,Sales Executive,7637,No,0.402,Medium
+RM106,Human Resources,Manager,18844,No,0.173,Low
+RM226,Research & Development,Research Scientist,2177,No,0.371,Medium
+RM233,Human Resources,Human Resources,2267,No,0.429,Medium
+RM744,Research & Development,Manufacturing Director,13726,No,0.223,Low
+RM759,Sales,Manager,11904,No,0.246,Low
+RM898,Sales,Sales Executive,5171,No,0.217,Low
+RM920,Research & Development,Manufacturing Director,10512,No,0.235,Low
+RM412,Research & Development,Manager,19566,No,0.346,Low
+RM428,Sales,Sales Executive,10266,No,0.322,Low
+RM537,Sales,Sales Executive,5405,No,0.43,Medium
+RM880,Sales,Sales Executive,5220,No,0.216,Low
+RM1210,Research & Development,Healthcare Representative,10883,No,0.136,Low

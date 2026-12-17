@@ -1,0 +1,5 @@
+income_quartile,min_income,max_income,headcount,attrition_count,attrition_rate_pct
+1,1009,2926,354,109,30.8
+2,2929,4941,353,46,13.0
+3,4941,8380,353,38,10.8
+4,8381,19999,353,36,10.2

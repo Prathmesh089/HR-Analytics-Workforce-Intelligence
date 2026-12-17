@@ -1,0 +1,27 @@
+Total Employees = COUNTROWS(fact_employee)
+Attrition Count = CALCULATE(COUNTROWS(fact_employee), fact_employee[Attrition_Flag] = 1)
+Active Employees = [Total Employees] - [Attrition Count]
+Attrition Rate = DIVIDE([Attrition Count], [Total Employees])
+Company Attrition Rate = CALCULATE([Attrition Rate], ALL(fact_employee), ALL(dim_department), ALL(dim_job_role), ALL(dim_age_group), ALL(dim_salary_slab), ALL(dim_tenure_band))
+Attrition vs Company = [Attrition Rate] - [Company Attrition Rate]
+Share of Attrition = DIVIDE([Attrition Count], CALCULATE([Attrition Count], ALL(fact_employee), ALL(dim_department), ALL(dim_job_role), ALL(dim_age_group), ALL(dim_salary_slab), ALL(dim_tenure_band)))
+
+Avg Age = AVERAGE(fact_employee[Age])
+Avg Monthly Income = AVERAGE(fact_employee[MonthlyIncome])
+Avg Years at Company = AVERAGE(fact_employee[YearsAtCompany])
+Avg Tenure of Leavers = CALCULATE(AVERAGE(fact_employee[YearsAtCompany]), fact_employee[Attrition_Flag] = 1)
+Avg Satisfaction Score = AVERAGE(fact_employee[Satisfaction_Score])
+Early Attrition % = DIVIDE(CALCULATE(COUNTROWS(fact_employee), fact_employee[Attrition_Flag] = 1, fact_employee[YearsAtCompany] <= 2), [Attrition Count])
+
+OverTime Attrition Rate = CALCULATE([Attrition Rate], fact_employee[OverTime] = "Yes")
+No OverTime Attrition Rate = CALCULATE([Attrition Rate], fact_employee[OverTime] = "No")
+OverTime Multiplier = DIVIDE([OverTime Attrition Rate], [No OverTime Attrition Rate])
+
+Replacement Cost % = LOOKUPVALUE(assumptions[value], assumptions[assumption], "replacement_cost_pct")
+Estimated Replacement Cost = SUMX(FILTER(fact_employee, fact_employee[Attrition_Flag] = 1), fact_employee[AnnualIncome]) * [Replacement Cost %]
+Cost per Leaver = DIVIDE([Estimated Replacement Cost], [Attrition Count])
+Share of Replacement Cost = DIVIDE([Estimated Replacement Cost], CALCULATE([Estimated Replacement Cost], ALL(fact_employee), ALL(dim_department), ALL(dim_job_role), ALL(dim_age_group), ALL(dim_salary_slab), ALL(dim_tenure_band)))
+
+High Risk Employees = CALCULATE(COUNTROWS(fact_attrition_risk), fact_attrition_risk[risk_band_key] = 3, fact_attrition_risk[Attrition_Flag] = 0)
+Medium Risk Employees = CALCULATE(COUNTROWS(fact_attrition_risk), fact_attrition_risk[risk_band_key] = 2, fact_attrition_risk[Attrition_Flag] = 0)
+Salary at Risk = SUMX(FILTER(fact_attrition_risk, fact_attrition_risk[risk_band_key] = 3 && fact_attrition_risk[Attrition_Flag] = 0), fact_attrition_risk[AnnualIncome])

@@ -1,0 +1,6 @@
+Tenure_Band,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+0-1,204,73,35.8,31.9,4563.0
+2-5,538,84,15.6,36.7,5265.0
+6-10,435,53,12.2,23.1,6615.0
+11-20,172,11,6.4,4.8,8979.0
+20+,64,8,12.5,3.5,16044.0

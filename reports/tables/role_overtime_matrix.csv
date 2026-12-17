@@ -1,0 +1,19 @@
+JobRole,OverTime,headcount,attrition_count,attrition_rate_pct
+Healthcare Representative,No,89,7,7.9
+Healthcare Representative,Yes,37,2,5.4
+Human Resources,No,39,7,17.9
+Human Resources,Yes,12,5,41.7
+Laboratory Technician,No,189,29,15.3
+Laboratory Technician,Yes,59,31,52.5
+Manager,No,73,1,1.4
+Manager,Yes,27,4,14.8
+Manufacturing Director,No,101,5,5.0
+Manufacturing Director,Yes,38,4,10.5
+Research Director,No,55,1,1.8
+Research Director,Yes,22,1,4.5
+Research Scientist,No,183,13,7.1
+Research Scientist,Yes,92,31,33.7
+Sales Executive,No,221,24,10.9
+Sales Executive,Yes,94,31,33.0
+Sales Representative,No,58,17,29.3
+Sales Representative,Yes,24,16,66.7

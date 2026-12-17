@@ -1,0 +1,4 @@
+risk_band,employees,expected_loss,expected_loss_per_employee
+Low,944,2822952.0,2990.0
+Medium,223,1702172.0,7633.0
+High,17,163840.0,9638.0

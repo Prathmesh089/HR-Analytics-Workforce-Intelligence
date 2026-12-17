@@ -1,0 +1,11 @@
+check_name,issue_count,note
+Total clean rows,1413,Rows in employees table
+Duplicate EmpID values,0,Should be 0
+Missing YearsWithCurrManager,0,Should be 0
+Years at company > total working years,0,Impossible: should be 0
+Years in role > years at company,0,Impossible: should be 0
+Years since promotion > years at company,0,Impossible: should be 0
+Years with manager > years at company,0,Possible data-entry issue
+Age group does not match age,0,Should be 0
+Salary slab does not match income,0,Should be 0
+Attrition flag does not match label,0,Should be 0

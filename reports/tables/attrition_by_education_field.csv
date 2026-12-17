@@ -1,0 +1,7 @@
+EducationField,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+Human Resources,26,7,26.9,3.1,7276.0
+Technical Degree,129,32,24.8,14.0,5749.0
+Marketing,153,34,22.2,14.8,7290.0
+Life Sciences,585,88,15.0,38.4,6529.0
+Other,80,11,13.8,4.8,5819.0
+Medical,440,57,13.0,24.9,6548.0

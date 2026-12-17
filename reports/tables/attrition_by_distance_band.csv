@@ -1,0 +1,4 @@
+Distance_Band,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+Near (1-5 km),605,85,14.0,37.1,6717.0
+Medium (6-15 km),490,78,15.9,34.1,6409.0
+Far (16+ km),318,66,20.8,28.8,6315.0

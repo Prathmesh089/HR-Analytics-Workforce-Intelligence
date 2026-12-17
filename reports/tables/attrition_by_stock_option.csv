@@ -1,0 +1,5 @@
+StockOptionLevel,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+0,601,150,25.0,65.5,6205.0
+1,576,54,9.4,23.6,7033.0
+2,154,11,7.1,4.8,6178.0
+3,82,14,17.1,6.1,5860.0

@@ -1,0 +1,5 @@
+SalarySlab,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+Upto 5k,717,158,22.0,69.0,3188.0
+5k-10k,424,48,11.3,21.0,6804.0
+10k-15k,142,18,12.7,7.9,11954.0
+15k+,130,5,3.8,2.2,18034.0

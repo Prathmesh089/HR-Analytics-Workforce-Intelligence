@@ -1,0 +1,11 @@
+EmpID,JobRole,Department,MonthlyIncome,risk_score,risk_band,expected_loss
+RM238,Manager,Sales,19068,0.41,Medium,38212.27
+RM317,Healthcare Representative,Research & Development,13964,0.36,Medium,27983.86
+RM056,Research Director,Research & Development,13458,0.4,Medium,26969.83
+RM888,Research Director,Research & Development,13191,0.4,Medium,26434.76
+RM685,Sales Executive,Sales,9705,0.4,Medium,19448.82
+RM1012,Sales Executive,Sales,9278,0.49,Medium,18593.11
+RM871,Sales Executive,Sales,8966,0.35,Medium,17967.86
+RM1451,Human Resources,Human Resources,8837,0.41,Medium,17709.35
+RM424,Sales Executive,Sales,8412,0.36,Medium,16857.65
+RM1360,Sales Executive,Sales,8103,0.35,Medium,16238.41

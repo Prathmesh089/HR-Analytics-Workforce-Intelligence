@@ -1,0 +1,6 @@
+AgeGroup,headcount,attrition_count,attrition_rate_pct,share_of_attrition_pct,avg_monthly_income
+18-25,117,43,36.8,18.8,2922.0
+26-35,585,111,19.0,48.5,4901.0
+36-45,446,41,9.2,17.9,7117.0
+46-55,221,26,11.8,11.4,10912.0
+55+,44,8,18.2,3.5,9486.0

@@ -1,0 +1,51 @@
+segment_type,segment,headcount,attrition_count,attrition_rate_pct
+Department,Human Resources,62,12,19.4
+Department,Research & Development,918,127,13.8
+Department,Sales,433,90,20.8
+JobRole,Healthcare Representative,126,9,7.1
+JobRole,Human Resources,51,12,23.5
+JobRole,Laboratory Technician,248,60,24.2
+JobRole,Manager,100,5,5.0
+JobRole,Manufacturing Director,139,9,6.5
+JobRole,Research Director,77,2,2.6
+JobRole,Research Scientist,275,44,16.0
+JobRole,Sales Executive,315,55,17.5
+JobRole,Sales Representative,82,33,40.2
+AgeGroup,18-25,117,43,36.8
+AgeGroup,26-35,585,111,19.0
+AgeGroup,36-45,446,41,9.2
+AgeGroup,46-55,221,26,11.8
+AgeGroup,55+,44,8,18.2
+SalarySlab,10k-15k,142,18,12.7
+SalarySlab,15k+,130,5,3.8
+SalarySlab,5k-10k,424,48,11.3
+SalarySlab,Upto 5k,717,158,22.0
+EducationField,Human Resources,26,7,26.9
+EducationField,Life Sciences,585,88,15.0
+EducationField,Marketing,153,34,22.2
+EducationField,Medical,440,57,13.0
+EducationField,Other,80,11,13.8
+EducationField,Technical Degree,129,32,24.8
+Tenure_Band,0-1,204,73,35.8
+Tenure_Band,11-20,172,11,6.4
+Tenure_Band,2-5,538,84,15.6
+Tenure_Band,20+,64,8,12.5
+Tenure_Band,6-10,435,53,12.2
+OverTime,No,1008,104,10.3
+OverTime,Yes,405,125,30.9
+BusinessTravel,Non-Travel,147,12,8.2
+BusinessTravel,Travel_Frequently,268,67,25.0
+BusinessTravel,Travel_Rarely,998,150,15.0
+MaritalStatus,Divorced,316,32,10.1
+MaritalStatus,Married,649,80,12.3
+MaritalStatus,Single,448,117,26.1
+Gender,Female,566,84,14.8
+Gender,Male,847,145,17.1
+Job_Satisfaction_Level,High,426,71,16.7
+Job_Satisfaction_Level,Low,274,62,22.6
+Job_Satisfaction_Level,Medium,274,46,16.8
+Job_Satisfaction_Level,Very High,439,50,11.4
+Work_Life_Balance_Level,Bad,78,25,32.1
+Work_Life_Balance_Level,Best,150,26,17.3
+Work_Life_Balance_Level,Better,855,123,14.4
+Work_Life_Balance_Level,Good,330,55,16.7
